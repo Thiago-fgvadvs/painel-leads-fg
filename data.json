@@ -1,5 +1,5 @@
 {
- "gerado_em": "29/11/2026, 16:57",
+ "gerado_em": "29/11/2026, 17:12",
  "data_ref": "29/11/2026",
  "sla_min": 15,
  "kpi": {
@@ -28,10 +28,10 @@
  "juridico": {
   "dias": 7,
   "grupos_ativos": 211,
-  "turnos": 520,
+  "turnos": 521,
   "respondidos": 517,
-  "sem_resposta": 3,
-  "sem_resposta_grupos": 3,
+  "sem_resposta": 4,
+  "sem_resposta_grupos": 4,
   "mediana_min": 31.6,
   "atendentes": [
    {
@@ -61,6 +61,12 @@
    }
   ],
   "sem_resposta_lista": [
+   {
+    "grupo": "M.R.F x KHRONOS SERVICOS ESPECIALIZADOS LTDA",
+    "dia": "29/11",
+    "desde": "17:09",
+    "ts": 1795982983220
+   },
    {
     "grupo": "Á.C",
     "dia": "26/11",
@@ -102,6 +108,12 @@
     "dia": "26/11",
     "desde": "12:21",
     "ts": 1795706486128
+   },
+   {
+    "grupo": "M.R.F x KHRONOS SERVICOS ESPECIALIZADOS LTDA",
+    "dia": "29/11",
+    "desde": "17:09",
+    "ts": 1795982983220
    }
   ]
  },
@@ -122,7 +134,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-11-29T18:27:56.759Z",
-  "min_sem_lead": 90
+  "min_sem_lead": 105
  },
  "leads": [
   {
