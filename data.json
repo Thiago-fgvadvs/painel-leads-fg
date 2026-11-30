@@ -1,63 +1,61 @@
 {
- "gerado_em": "29/11/2026, 21:45",
- "data_ref": "29/11/2026",
+ "gerado_em": "30/11/2026, 07:00",
+ "data_ref": "30/11/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 1,
+  "total": 0,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 44,
+  "leads_7d": 35,
   "tickets_abertos": 237,
   "periodo_dias": 7
  },
  "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 1
+  "Direto/Indicacao": 0
  },
  "criativos": [],
- "areas": {
-  "Nao identificada": 1
- },
+ "areas": {},
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 215,
-  "turnos": 521,
-  "respondidos": 517,
-  "sem_resposta": 4,
-  "sem_resposta_grupos": 4,
-  "mediana_min": 31.6,
+  "grupos_ativos": 185,
+  "turnos": 392,
+  "respondidos": 389,
+  "sem_resposta": 3,
+  "sem_resposta_grupos": 3,
+  "mediana_min": 30,
   "atendentes": [
    {
     "nome": "Advogados - FG",
-    "respostas": 467,
-    "mediana_min": 26
+    "respostas": 351,
+    "mediana_min": 24.9
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 30,
+    "respostas": 26,
     "mediana_min": 838.7
    },
    {
     "nome": "—",
-    "respostas": 17,
-    "mediana_min": 2.4
-   },
-   {
-    "nome": "Roseli",
-    "respostas": 2,
-    "mediana_min": 2096.6
+    "respostas": 10,
+    "mediana_min": 6.3
    },
    {
     "nome": "Tiago Bernardo",
     "respostas": 1,
     "mediana_min": 915.9
+   },
+   {
+    "nome": "Roseli",
+    "respostas": 1,
+    "mediana_min": 3078.2
    }
   ],
   "sem_resposta_lista": [
@@ -78,12 +76,6 @@
     "dia": "26/11",
     "desde": "11:35",
     "ts": 1795703734988
-   },
-   {
-    "grupo": "A.J.P.B",
-    "dia": "23/11",
-    "desde": "11:58",
-    "ts": 1795445903584
    }
   ]
  },
@@ -91,12 +83,6 @@
   "dias": 7,
   "leads": [],
   "grupos": [
-   {
-    "grupo": "A.J.P.B",
-    "dia": "23/11",
-    "desde": "11:58",
-    "ts": 1795445903584
-   },
    {
     "grupo": "R.G.D.S x NOVAMED",
     "dia": "26/11",
@@ -133,20 +119,8 @@
   "espera_media_s": 3379
  },
  "captacao": {
-  "ultimo_lead_at": "2026-11-29T18:27:56.759Z",
-  "min_sem_lead": 377
+  "ultimo_lead_at": "2026-11-30T02:47:20.890Z",
+  "min_sem_lead": 433
  },
- "leads": [
-  {
-   "nome": "Julio cesar",
-   "tel": "5511*****922",
-   "criado": "15:27",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  }
- ]
+ "leads": []
 }
