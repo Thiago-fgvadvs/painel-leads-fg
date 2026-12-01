@@ -1,69 +1,61 @@
 {
- "gerado_em": "30/11/2026, 21:52",
- "data_ref": "30/11/2026",
+ "gerado_em": "01/12/2026, 07:07",
+ "data_ref": "01/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 5,
-  "no_sla": 1,
+  "total": 0,
+  "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
-  "pct_sla": 100,
-  "mediana_geral": 0.6,
-  "leads_7d": 40,
+  "pct_sla": 0,
+  "mediana_geral": null,
+  "leads_7d": 30,
   "tickets_abertos": 241,
   "periodo_dias": 7
  },
- "atendentes": [
-  {
-   "nome": "FG Advogados - Isadora ",
-   "leads": 1,
-   "mediana_min": 0.6
-  }
- ],
+ "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 5
+  "Direto/Indicacao": 0
  },
  "criativos": [],
- "areas": {
-  "Nao identificada": 5
- },
+ "areas": {},
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 205,
-  "turnos": 489,
-  "respondidos": 487,
+  "grupos_ativos": 180,
+  "turnos": 347,
+  "respondidos": 345,
   "sem_resposta": 2,
   "sem_resposta_grupos": 2,
-  "mediana_min": 33,
+  "mediana_min": 34.7,
   "atendentes": [
    {
     "nome": "Advogados - FG",
-    "respostas": 435,
-    "mediana_min": 25.4
+    "respostas": 304,
+    "mediana_min": 29.7
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 35,
+    "respostas": 33,
     "mediana_min": 937.8
-   },
-   {
-    "nome": "—",
-    "respostas": 12,
-    "mediana_min": 6.3
    },
    {
     "nome": "Roseli",
     "respostas": 3,
-    "mediana_min": 3078.2
+    "mediana_min": 304.6
+   },
+   {
+    "nome": "—",
+    "respostas": 3,
+    "mediana_min": 2.4
    },
    {
     "nome": "Tiago Bernardo",
     "respostas": 2,
-    "mediana_min": 541.4
+    "mediana_min": 171.2
    }
   ],
   "sem_resposta_lista": [
@@ -116,63 +108,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-11-30T21:02:49.049Z",
-  "min_sem_lead": 230
+  "min_sem_lead": 785
  },
- "leads": [
-  {
-   "nome": "JÚLIO CÉSAR",
-   "tel": "5581*****819",
-   "criado": "18:02",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.6,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Elvira Neves Viana",
-   "tel": "5595*****804",
-   "criado": "17:26",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "556993926064",
-   "tel": "5569*****064",
-   "criado": "10:49",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Vanete❣️",
-   "tel": "5515*****743",
-   "criado": "14:37",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Roberto Chagas",
-   "tel": "5596*****996",
-   "criado": "07:13",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  }
- ]
+ "leads": []
 }
