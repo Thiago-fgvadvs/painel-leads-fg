@@ -1,5 +1,5 @@
 {
- "gerado_em": "01/12/2026, 16:28",
+ "gerado_em": "01/12/2026, 16:44",
  "data_ref": "01/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -11,7 +11,7 @@
   "pct_sla": 100,
   "mediana_geral": 0.5,
   "leads_7d": 32,
-  "tickets_abertos": 249,
+  "tickets_abertos": 248,
   "periodo_dias": 7
  },
  "atendentes": [
@@ -36,15 +36,15 @@
   "dias": 7,
   "grupos_ativos": 202,
   "turnos": 388,
-  "respondidos": 384,
-  "sem_resposta": 4,
-  "sem_resposta_grupos": 4,
-  "mediana_min": 48,
+  "respondidos": 386,
+  "sem_resposta": 2,
+  "sem_resposta_grupos": 2,
+  "mediana_min": 48.5,
   "atendentes": [
    {
     "nome": "Advogados - FG",
-    "respostas": 316,
-    "mediana_min": 28.9
+    "respostas": 317,
+    "mediana_min": 29.5
    },
    {
     "nome": "FG Advogados - Isadora ",
@@ -53,8 +53,8 @@
    },
    {
     "nome": "Tiago Bernardo",
-    "respostas": 22,
-    "mediana_min": 830.5
+    "respostas": 23,
+    "mediana_min": 413.4
    },
    {
     "nome": "—",
@@ -68,18 +68,6 @@
    }
   ],
   "sem_resposta_lista": [
-   {
-    "grupo": "M.A x GL DA SILVA APOIO ADMINISTRATIVO",
-    "dia": "01/12",
-    "desde": "13:30",
-    "ts": 1796142641593
-   },
-   {
-    "grupo": "J.A.D.A x BRASAL REFRIGERANTES S/A",
-    "dia": "01/12",
-    "desde": "13:01",
-    "ts": 1796140909558
-   },
    {
     "grupo": "E.D.A.S x INSS",
     "dia": "30/11",
@@ -109,18 +97,6 @@
     "dia": "30/11",
     "desde": "13:45",
     "ts": 1796057154747
-   },
-   {
-    "grupo": "J.A.D.A x BRASAL REFRIGERANTES S/A",
-    "dia": "01/12",
-    "desde": "13:01",
-    "ts": 1796140909558
-   },
-   {
-    "grupo": "M.A x GL DA SILVA APOIO ADMINISTRATIVO",
-    "dia": "01/12",
-    "desde": "13:30",
-    "ts": 1796142641593
    }
   ]
  },
@@ -131,17 +107,17 @@
   "lista": []
  },
  "agora": {
-  "fila": 161,
-  "abertos": 249,
+  "fila": 162,
+  "abertos": 248,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
   "ausentes": 0,
-  "espera_media_s": 3291
+  "espera_media_s": 3274
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-01T16:59:14.433Z",
-  "min_sem_lead": 150
+  "min_sem_lead": 165
  },
  "leads": [
   {
