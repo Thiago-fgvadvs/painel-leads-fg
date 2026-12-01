@@ -1,5 +1,5 @@
 {
- "gerado_em": "01/12/2026, 12:41",
+ "gerado_em": "01/12/2026, 12:56",
  "data_ref": "01/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -11,7 +11,7 @@
   "pct_sla": 100,
   "mediana_geral": 0.5,
   "leads_7d": 31,
-  "tickets_abertos": 244,
+  "tickets_abertos": 246,
   "periodo_dias": 7
  },
  "atendentes": [
@@ -34,10 +34,10 @@
  "juridico": {
   "dias": 7,
   "grupos_ativos": 193,
-  "turnos": 365,
+  "turnos": 366,
   "respondidos": 363,
-  "sem_resposta": 2,
-  "sem_resposta_grupos": 2,
+  "sem_resposta": 3,
+  "sem_resposta_grupos": 3,
   "mediana_min": 36.2,
   "atendentes": [
    {
@@ -68,6 +68,12 @@
   ],
   "sem_resposta_lista": [
    {
+    "grupo": "E.V.D.A x SOMA CAMPINAS PRODUTOS DE HIGIENE LTDA",
+    "dia": "01/12",
+    "desde": "12:11",
+    "ts": 1796137883508
+   },
+   {
     "grupo": "M.R.F x KHRONOS SERVICOS ESPECIALIZADOS LTDA",
     "dia": "30/11",
     "desde": "11:39",
@@ -96,6 +102,12 @@
     "dia": "30/11",
     "desde": "11:39",
     "ts": 1796049551648
+   },
+   {
+    "grupo": "E.V.D.A x SOMA CAMPINAS PRODUTOS DE HIGIENE LTDA",
+    "dia": "01/12",
+    "desde": "12:11",
+    "ts": 1796137883508
    }
   ]
  },
@@ -106,8 +118,8 @@
   "lista": []
  },
  "agora": {
-  "fila": 159,
-  "abertos": 244,
+  "fila": 160,
+  "abertos": 246,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
@@ -116,7 +128,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-01T14:18:36.393Z",
-  "min_sem_lead": 83
+  "min_sem_lead": 98
  },
  "leads": [
   {
