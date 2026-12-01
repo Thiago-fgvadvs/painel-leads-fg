@@ -1,5 +1,5 @@
 {
- "gerado_em": "01/12/2026, 15:28",
+ "gerado_em": "01/12/2026, 15:43",
  "data_ref": "01/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -11,7 +11,7 @@
   "pct_sla": 100,
   "mediana_geral": 0.5,
   "leads_7d": 32,
-  "tickets_abertos": 250,
+  "tickets_abertos": 249,
   "periodo_dias": 7
  },
  "atendentes": [
@@ -35,11 +35,11 @@
  "juridico": {
   "dias": 7,
   "grupos_ativos": 201,
-  "turnos": 386,
-  "respondidos": 381,
-  "sem_resposta": 5,
-  "sem_resposta_grupos": 5,
-  "mediana_min": 47.6,
+  "turnos": 388,
+  "respondidos": 384,
+  "sem_resposta": 4,
+  "sem_resposta_grupos": 4,
+  "mediana_min": 48,
   "atendentes": [
    {
     "nome": "Advogados - FG",
@@ -48,13 +48,13 @@
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 39,
-    "mediana_min": 937.8
+    "respostas": 40,
+    "mediana_min": 930
    },
    {
     "nome": "Tiago Bernardo",
-    "respostas": 20,
-    "mediana_min": 804.3
+    "respostas": 22,
+    "mediana_min": 830.5
    },
    {
     "nome": "—",
@@ -79,12 +79,6 @@
     "dia": "01/12",
     "desde": "13:01",
     "ts": 1796140909558
-   },
-   {
-    "grupo": "T.C.M x MUNICIPIO DE LUIZ ALVES",
-    "dia": "01/12",
-    "desde": "08:34",
-    "ts": 1796124886107
    },
    {
     "grupo": "E.D.A.S x INSS",
@@ -117,12 +111,6 @@
     "ts": 1796057154747
    },
    {
-    "grupo": "T.C.M x MUNICIPIO DE LUIZ ALVES",
-    "dia": "01/12",
-    "desde": "08:34",
-    "ts": 1796124886107
-   },
-   {
     "grupo": "J.A.D.A x BRASAL REFRIGERANTES S/A",
     "dia": "01/12",
     "desde": "13:01",
@@ -143,8 +131,8 @@
   "lista": []
  },
  "agora": {
-  "fila": 162,
-  "abertos": 250,
+  "fila": 161,
+  "abertos": 249,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
@@ -153,7 +141,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-01T16:59:14.433Z",
-  "min_sem_lead": 89
+  "min_sem_lead": 104
  },
  "leads": [
   {
