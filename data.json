@@ -1,5 +1,5 @@
 {
- "gerado_em": "01/12/2026, 14:42",
+ "gerado_em": "01/12/2026, 14:57",
  "data_ref": "01/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -11,7 +11,7 @@
   "pct_sla": 100,
   "mediana_geral": 0.5,
   "leads_7d": 32,
-  "tickets_abertos": 247,
+  "tickets_abertos": 248,
   "periodo_dias": 7
  },
  "atendentes": [
@@ -35,10 +35,10 @@
  "juridico": {
   "dias": 7,
   "grupos_ativos": 201,
-  "turnos": 374,
+  "turnos": 375,
   "respondidos": 371,
-  "sem_resposta": 3,
-  "sem_resposta_grupos": 3,
+  "sem_resposta": 4,
+  "sem_resposta_grupos": 4,
   "mediana_min": 42.6,
   "atendentes": [
    {
@@ -81,6 +81,12 @@
     "ts": 1796140909558
    },
    {
+    "grupo": "E.D.A.S x INSS",
+    "dia": "30/11",
+    "desde": "13:45",
+    "ts": 1796057154747
+   },
+   {
     "grupo": "R.G.D.S x NOVAMED",
     "dia": "26/11",
     "desde": "11:35",
@@ -97,6 +103,12 @@
     "dia": "26/11",
     "desde": "11:35",
     "ts": 1795703734988
+   },
+   {
+    "grupo": "E.D.A.S x INSS",
+    "dia": "30/11",
+    "desde": "13:45",
+    "ts": 1796057154747
    },
    {
     "grupo": "J.A.D.A x BRASAL REFRIGERANTES S/A",
@@ -119,8 +131,8 @@
   "lista": []
  },
  "agora": {
-  "fila": 161,
-  "abertos": 247,
+  "fila": 162,
+  "abertos": 248,
   "com_atendimento": 3,
   "online": 1,
   "offline": 2,
@@ -129,7 +141,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-01T16:59:14.433Z",
-  "min_sem_lead": 43
+  "min_sem_lead": 59
  },
  "leads": [
   {
