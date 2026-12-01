@@ -1,5 +1,5 @@
 {
- "gerado_em": "01/12/2026, 12:56",
+ "gerado_em": "01/12/2026, 13:11",
  "data_ref": "01/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -11,7 +11,7 @@
   "pct_sla": 100,
   "mediana_geral": 0.5,
   "leads_7d": 31,
-  "tickets_abertos": 246,
+  "tickets_abertos": 245,
   "periodo_dias": 7
  },
  "atendentes": [
@@ -34,11 +34,11 @@
  "juridico": {
   "dias": 7,
   "grupos_ativos": 193,
-  "turnos": 366,
-  "respondidos": 363,
-  "sem_resposta": 3,
-  "sem_resposta_grupos": 3,
-  "mediana_min": 36.2,
+  "turnos": 370,
+  "respondidos": 368,
+  "sem_resposta": 2,
+  "sem_resposta_grupos": 2,
+  "mediana_min": 42.3,
   "atendentes": [
    {
     "nome": "Advogados - FG",
@@ -51,6 +51,11 @@
     "mediana_min": 937.8
    },
    {
+    "nome": "Tiago Bernardo",
+    "respostas": 7,
+    "mediana_min": 1247.5
+   },
+   {
     "nome": "—",
     "respostas": 3,
     "mediana_min": 2.4
@@ -59,25 +64,14 @@
     "nome": "Roseli",
     "respostas": 3,
     "mediana_min": 304.6
-   },
-   {
-    "nome": "Tiago Bernardo",
-    "respostas": 2,
-    "mediana_min": 171.2
    }
   ],
   "sem_resposta_lista": [
    {
-    "grupo": "E.V.D.A x SOMA CAMPINAS PRODUTOS DE HIGIENE LTDA",
+    "grupo": "J.A.D.A x BRASAL REFRIGERANTES S/A",
     "dia": "01/12",
-    "desde": "12:11",
-    "ts": 1796137883508
-   },
-   {
-    "grupo": "M.R.F x KHRONOS SERVICOS ESPECIALIZADOS LTDA",
-    "dia": "30/11",
-    "desde": "11:39",
-    "ts": 1796049551648
+    "desde": "13:01",
+    "ts": 1796140909558
    },
    {
     "grupo": "R.G.D.S x NOVAMED",
@@ -98,16 +92,10 @@
     "ts": 1795703734988
    },
    {
-    "grupo": "M.R.F x KHRONOS SERVICOS ESPECIALIZADOS LTDA",
-    "dia": "30/11",
-    "desde": "11:39",
-    "ts": 1796049551648
-   },
-   {
-    "grupo": "E.V.D.A x SOMA CAMPINAS PRODUTOS DE HIGIENE LTDA",
+    "grupo": "J.A.D.A x BRASAL REFRIGERANTES S/A",
     "dia": "01/12",
-    "desde": "12:11",
-    "ts": 1796137883508
+    "desde": "13:01",
+    "ts": 1796140909558
    }
   ]
  },
@@ -118,8 +106,8 @@
   "lista": []
  },
  "agora": {
-  "fila": 160,
-  "abertos": 246,
+  "fila": 159,
+  "abertos": 245,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
@@ -128,7 +116,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-01T14:18:36.393Z",
-  "min_sem_lead": 98
+  "min_sem_lead": 113
  },
  "leads": [
   {
