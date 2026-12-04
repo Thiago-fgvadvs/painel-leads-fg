@@ -1,71 +1,58 @@
 {
- "gerado_em": "03/12/2026, 21:45",
- "data_ref": "03/12/2026",
+ "gerado_em": "04/12/2026, 07:00",
+ "data_ref": "04/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 4,
-  "no_sla": 1,
+  "total": 1,
+  "no_sla": 0,
   "fora_sla": 0,
-  "sem_resposta": 1,
+  "sem_resposta": 0,
   "fora_horario": 0,
-  "pct_sla": 100,
-  "mediana_geral": 0.5,
-  "leads_7d": 34,
+  "pct_sla": 0,
+  "mediana_geral": null,
+  "leads_7d": 33,
   "tickets_abertos": 238,
   "periodo_dias": 7
  },
- "atendentes": [
-  {
-   "nome": "FG Advogados - Isadora ",
-   "leads": 1,
-   "mediana_min": 0.5
-  }
- ],
+ "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 4
+  "Direto/Indicacao": 1
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 4
+  "Nao identificada": 1
  },
- "sem_resposta_lista": [
-  {
-   "nome": "Geraldo Rosa",
-   "tel": "5535*****956",
-   "criado": "13:25",
-   "area": "Nao identificada"
-  }
- ],
+ "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 197,
-  "turnos": 563,
-  "respondidos": 563,
+  "grupos_ativos": 177,
+  "turnos": 489,
+  "respondidos": 489,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
-  "mediana_min": 3.8,
+  "mediana_min": 2.4,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 300,
+    "respostas": 302,
     "mediana_min": 2.1
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 166,
-    "mediana_min": 35.9
+    "respostas": 104,
+    "mediana_min": 25
    },
    {
     "nome": "Tiago Bernardo",
-    "respostas": 59,
-    "mediana_min": 1457.4
+    "respostas": 58,
+    "mediana_min": 1455.6
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 33,
-    "mediana_min": 942.4
+    "respostas": 20,
+    "mediana_min": 932.3
    },
    {
     "nome": "—",
@@ -75,7 +62,7 @@
    {
     "nome": "Roseli",
     "respostas": 2,
-    "mediana_min": 2113.2
+    "mediana_min": 14.4
    }
   ],
   "sem_resposta_lista": []
@@ -109,47 +96,14 @@
   "espera_media_s": 3361
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-03T23:41:05.389Z",
-  "min_sem_lead": 64
+  "ultimo_lead_at": "2026-12-04T09:57:58.544Z",
+  "min_sem_lead": 2
  },
  "leads": [
   {
-   "nome": "Geraldo Rosa",
-   "tel": "5535*****956",
-   "criado": "13:25",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "SEM_RESPOSTA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "G & L Inteligência Contábil",
-   "tel": "5511*****820",
-   "criado": "10:21",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.5,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Marlene",
-   "tel": "5511*****149",
-   "criado": "07:23",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Black Ferreira",
-   "tel": "5516*****601",
-   "criado": "20:41",
+   "nome": "Erica 😍😘🥰",
+   "tel": "5511*****654",
+   "criado": "06:57",
    "atendente": "—",
    "espera_min": null,
    "status": "RESOLVIDO",
