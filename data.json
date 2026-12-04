@@ -1,49 +1,49 @@
 {
- "gerado_em": "04/12/2026, 13:17",
+ "gerado_em": "04/12/2026, 13:32",
  "data_ref": "04/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 2,
-  "no_sla": 1,
+  "total": 3,
+  "no_sla": 2,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
-  "mediana_geral": 0.5,
-  "leads_7d": 34,
-  "tickets_abertos": 244,
+  "mediana_geral": 0.6,
+  "leads_7d": 35,
+  "tickets_abertos": 245,
   "periodo_dias": 7
  },
  "atendentes": [
   {
    "nome": "FG Advogados - Isadora ",
-   "leads": 1,
-   "mediana_min": 0.5
+   "leads": 2,
+   "mediana_min": 0.6
   }
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 2
+  "Direto/Indicacao": 3
  },
  "criativos": [],
  "areas": {
-  "Trabalhista": 1,
-  "Nao identificada": 1
+  "Nao identificada": 2,
+  "Trabalhista": 1
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 193,
-  "turnos": 577,
-  "respondidos": 577,
+  "grupos_ativos": 194,
+  "turnos": 579,
+  "respondidos": 579,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 386,
+    "respostas": 388,
     "mediana_min": 2.1
    },
    {
@@ -94,19 +94,30 @@
   "lista": []
  },
  "agora": {
-  "fila": 159,
-  "abertos": 244,
+  "fila": 160,
+  "abertos": 245,
   "com_atendimento": 3,
   "online": 1,
   "offline": 2,
   "ausentes": 1,
-  "espera_media_s": 3276
+  "espera_media_s": 3260
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-04T16:09:32.201Z",
-  "min_sem_lead": 8
+  "ultimo_lead_at": "2026-12-04T16:27:24.652Z",
+  "min_sem_lead": 5
  },
  "leads": [
+  {
+   "nome": "Jaime",
+   "tel": "5596*****996",
+   "criado": "13:27",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.6,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
   {
    "nome": "Carlos Régis",
    "tel": "5588*****734",
