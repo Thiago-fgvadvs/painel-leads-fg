@@ -1,5 +1,5 @@
 {
- "gerado_em": "04/12/2026, 10:01",
+ "gerado_em": "04/12/2026, 10:16",
  "data_ref": "04/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -27,16 +27,16 @@
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 185,
-  "turnos": 523,
-  "respondidos": 522,
-  "sem_resposta": 1,
-  "sem_resposta_grupos": 1,
-  "mediana_min": 2.4,
+  "grupos_ativos": 188,
+  "turnos": 529,
+  "respondidos": 529,
+  "sem_resposta": 0,
+  "sem_resposta_grupos": 0,
+  "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 334,
+    "respostas": 341,
     "mediana_min": 2.1
    },
    {
@@ -65,14 +65,7 @@
     "mediana_min": 14.4
    }
   ],
-  "sem_resposta_lista": [
-   {
-    "grupo": "G.D.S.B x VIVA SERVICOS LTDA",
-    "dia": "04/12",
-    "desde": "10:00",
-    "ts": 1796389230795
-   }
-  ]
+  "sem_resposta_lista": []
  },
  "pendencias": {
   "dias": 7,
@@ -85,14 +78,7 @@
     "ts": 1796315139507
    }
   ],
-  "grupos": [
-   {
-    "grupo": "G.D.S.B x VIVA SERVICOS LTDA",
-    "dia": "04/12",
-    "desde": "10:00",
-    "ts": 1796389230795
-   }
-  ]
+  "grupos": []
  },
  "contratos": {
   "dias": 7,
@@ -101,17 +87,17 @@
   "lista": []
  },
  "agora": {
-  "fila": 156,
+  "fila": 155,
   "abertos": 240,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
   "ausentes": 0,
-  "espera_media_s": 3326
+  "espera_media_s": 3310
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-04T09:57:58.544Z",
-  "min_sem_lead": 183
+  "min_sem_lead": 198
  },
  "leads": [
   {
