@@ -1,17 +1,17 @@
 {
- "gerado_em": "05/12/2026, 12:22",
+ "gerado_em": "05/12/2026, 12:37",
  "data_ref": "05/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 4,
+  "total": 5,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 1,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 39,
-  "tickets_abertos": 251,
+  "leads_7d": 40,
+  "tickets_abertos": 252,
   "periodo_dias": 7
  },
  "atendentes": [
@@ -23,12 +23,12 @@
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 4
+  "Direto/Indicacao": 5
  },
  "criativos": [],
  "areas": {
   "Trabalhista": 1,
-  "Nao identificada": 3
+  "Nao identificada": 4
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
@@ -94,17 +94,17 @@
   "lista": []
  },
  "agora": {
-  "fila": 166,
-  "abertos": 251,
+  "fila": 167,
+  "abertos": 252,
   "com_atendimento": 3,
   "online": 1,
   "offline": 3,
   "ausentes": 0,
-  "espera_media_s": 3282
+  "espera_media_s": 3266
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-05T14:25:01.717Z",
-  "min_sem_lead": 58
+  "ultimo_lead_at": "2026-12-05T15:34:26.978Z",
+  "min_sem_lead": 3
  },
  "leads": [
   {
@@ -133,6 +133,17 @@
    "nome": "Rosana Chiquinato Barbosa",
    "tel": "5518*****863",
    "criado": "04:04",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
+  {
+   "nome": "Iter Silva",
+   "tel": "5533*****449",
+   "criado": "12:34",
    "atendente": "—",
    "espera_min": null,
    "status": "RESOLVIDO",
