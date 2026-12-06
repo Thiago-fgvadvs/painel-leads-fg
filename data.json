@@ -1,65 +1,56 @@
 {
- "gerado_em": "05/12/2026, 21:56",
- "data_ref": "05/12/2026",
+ "gerado_em": "06/12/2026, 07:11",
+ "data_ref": "06/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 7,
+  "total": 0,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
-  "fora_horario": 1,
+  "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 42,
+  "leads_7d": 40,
   "tickets_abertos": 252,
   "periodo_dias": 7
  },
- "atendentes": [
-  {
-   "nome": "FG Advogados - Isadora ",
-   "leads": 1,
-   "mediana_min": null
-  }
- ],
+ "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 7
+  "Direto/Indicacao": 0
  },
  "criativos": [],
- "areas": {
-  "Trabalhista": 1,
-  "Nao identificada": 6
- },
+ "areas": {},
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 208,
-  "turnos": 679,
-  "respondidos": 679,
+  "grupos_ativos": 204,
+  "turnos": 673,
+  "respondidos": 673,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2.2,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 489,
-    "mediana_min": 2
+    "respostas": 492,
+    "mediana_min": 2.1
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 108,
-    "mediana_min": 25
+    "respostas": 100,
+    "mediana_min": 20.2
    },
    {
     "nome": "Tiago Bernardo",
     "respostas": 58,
-    "mediana_min": 1455.6
+    "mediana_min": 1426.1
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 19,
-    "mediana_min": 294.4
+    "respostas": 18,
+    "mediana_min": 197
    },
    {
     "nome": "—",
@@ -104,85 +95,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-05T22:18:01.559Z",
-  "min_sem_lead": 158
+  "min_sem_lead": 713
  },
- "leads": [
-  {
-   "nome": "R$",
-   "tel": "5511*****062",
-   "criado": "05:49",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.6,
-   "status": "FORA_HORARIO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Trabalhista"
-  },
-  {
-   "nome": "Maria Lurdes",
-   "tel": "5573*****835",
-   "criado": "00:09",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Rosana Chiquinato Barbosa",
-   "tel": "5518*****863",
-   "criado": "04:04",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Iter Silva",
-   "tel": "5533*****449",
-   "criado": "12:34",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Geovana",
-   "tel": "5527*****294",
-   "criado": "19:18",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Joel Aparecido De Oliveir",
-   "tel": "5519*****396",
-   "criado": "11:25",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Arimateia Fragoso",
-   "tel": "5511*****896",
-   "criado": "19:15",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  }
- ]
+ "leads": []
 }
