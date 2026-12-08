@@ -1,46 +1,48 @@
 {
- "gerado_em": "08/12/2026, 09:38",
+ "gerado_em": "08/12/2026, 09:53",
  "data_ref": "08/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 0,
+  "total": 1,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 36,
+  "leads_7d": 37,
   "tickets_abertos": 257,
   "periodo_dias": 7
  },
  "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 0
+  "Direto/Indicacao": 1
  },
  "criativos": [],
- "areas": {},
+ "areas": {
+  "Nao identificada": 1
+ },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 188,
-  "turnos": 754,
-  "respondidos": 754,
+  "grupos_ativos": 189,
+  "turnos": 767,
+  "respondidos": 767,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
-  "mediana_min": 2.1,
+  "mediana_min": 2,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 705,
+    "respostas": 716,
     "mediana_min": 2
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 31,
-    "mediana_min": 19.8
+    "respostas": 33,
+    "mediana_min": 8.2
    },
    {
     "nome": "Tiago Bernardo",
@@ -89,8 +91,20 @@
   "espera_media_s": 11596
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-07T10:42:46.646Z",
-  "min_sem_lead": 1556
+  "ultimo_lead_at": "2026-12-08T12:49:12.723Z",
+  "min_sem_lead": 5
  },
- "leads": []
+ "leads": [
+  {
+   "nome": "ㅤCatia",
+   "tel": "5571*****211",
+   "criado": "09:49",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  }
+ ]
 }
