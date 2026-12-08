@@ -1,16 +1,16 @@
 {
- "gerado_em": "08/12/2026, 10:54",
+ "gerado_em": "08/12/2026, 11:09",
  "data_ref": "08/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 3,
+  "total": 4,
   "no_sla": 1,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
   "mediana_geral": 0.6,
-  "leads_7d": 39,
+  "leads_7d": 40,
   "tickets_abertos": 261,
   "periodo_dias": 7
  },
@@ -23,33 +23,33 @@
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 3
+  "Direto/Indicacao": 4
  },
  "criativos": [],
  "areas": {
   "Previdenciario": 1,
-  "Nao identificada": 2
+  "Nao identificada": 3
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 189,
-  "turnos": 791,
-  "respondidos": 791,
+  "turnos": 795,
+  "respondidos": 795,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 738,
+    "respostas": 741,
     "mediana_min": 2
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 35,
-    "mediana_min": 8
+    "respostas": 36,
+    "mediana_min": 8.1
    },
    {
     "nome": "Tiago Bernardo",
@@ -98,8 +98,8 @@
   "espera_media_s": 11432
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-08T13:37:24.754Z",
-  "min_sem_lead": 17
+  "ultimo_lead_at": "2026-12-08T14:06:11.275Z",
+  "min_sem_lead": 3
  },
  "leads": [
   {
@@ -112,6 +112,17 @@
    "origem": "Direto/Indicacao",
    "criativo": null,
    "area": "Previdenciario"
+  },
+  {
+   "nome": "Nathiele",
+   "tel": "5537*****426",
+   "criado": "11:06",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
   },
   {
    "nome": "ㅤCatia",
