@@ -1,17 +1,17 @@
 {
- "gerado_em": "08/12/2026, 10:24",
+ "gerado_em": "08/12/2026, 10:39",
  "data_ref": "08/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 2,
+  "total": 3,
   "no_sla": 1,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
   "mediana_geral": 0.6,
-  "leads_7d": 38,
-  "tickets_abertos": 260,
+  "leads_7d": 39,
+  "tickets_abertos": 261,
   "periodo_dias": 7
  },
  "atendentes": [
@@ -23,33 +23,33 @@
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 2
+  "Direto/Indicacao": 3
  },
  "criativos": [],
  "areas": {
   "Previdenciario": 1,
-  "Nao identificada": 1
+  "Nao identificada": 2
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 189,
-  "turnos": 781,
-  "respondidos": 781,
+  "turnos": 790,
+  "respondidos": 790,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 729,
+    "respostas": 737,
     "mediana_min": 2
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 34,
-    "mediana_min": 6.5
+    "respostas": 35,
+    "mediana_min": 8
    },
    {
     "nome": "Tiago Bernardo",
@@ -89,17 +89,17 @@
   "lista": []
  },
  "agora": {
-  "fila": 175,
-  "abertos": 260,
+  "fila": 176,
+  "abertos": 261,
   "com_atendimento": 3,
   "online": 1,
   "offline": 3,
   "ausentes": 0,
-  "espera_media_s": 11486
+  "espera_media_s": 11432
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-08T13:07:18.682Z",
-  "min_sem_lead": 17
+  "ultimo_lead_at": "2026-12-08T13:37:24.754Z",
+  "min_sem_lead": 2
  },
  "leads": [
   {
@@ -117,6 +117,17 @@
    "nome": "ㅤCatia",
    "tel": "5571*****211",
    "criado": "09:49",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
+  {
+   "nome": "Cláudia Cristina Pereira",
+   "tel": "5517*****326",
+   "criado": "10:37",
    "atendente": "—",
    "espera_min": null,
    "status": "RESOLVIDO",
