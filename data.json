@@ -1,16 +1,16 @@
 {
- "gerado_em": "08/12/2026, 16:41",
+ "gerado_em": "08/12/2026, 16:56",
  "data_ref": "08/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 4,
+  "total": 5,
   "no_sla": 1,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
   "mediana_geral": 0.6,
-  "leads_7d": 40,
+  "leads_7d": 41,
   "tickets_abertos": 265,
   "periodo_dias": 7
  },
@@ -23,27 +23,27 @@
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 4
+  "Direto/Indicacao": 5
  },
  "criativos": [],
  "areas": {
   "Previdenciario": 1,
-  "Nao identificada": 3
+  "Nao identificada": 4
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 196,
-  "turnos": 870,
-  "respondidos": 870,
+  "turnos": 872,
+  "respondidos": 872,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2.1,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 808,
+    "respostas": 809,
     "mediana_min": 2
    },
    {
@@ -58,8 +58,8 @@
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 7,
-    "mediana_min": 504.4
+    "respostas": 8,
+    "mediana_min": 285
    },
    {
     "nome": "—",
@@ -98,8 +98,8 @@
   "espera_media_s": 11378
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-08T14:06:11.275Z",
-  "min_sem_lead": 336
+  "ultimo_lead_at": "2026-12-08T19:49:33.068Z",
+  "min_sem_lead": 7
  },
  "leads": [
   {
@@ -112,6 +112,17 @@
    "origem": "Direto/Indicacao",
    "criativo": null,
    "area": "Previdenciario"
+  },
+  {
+   "nome": "Luciana Vieira",
+   "tel": "5532*****804",
+   "criado": "16:49",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
   },
   {
    "nome": "Nathiele",
