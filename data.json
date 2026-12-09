@@ -1,48 +1,49 @@
 {
- "gerado_em": "09/12/2026, 12:45",
+ "gerado_em": "09/12/2026, 13:00",
  "data_ref": "09/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 3,
-  "no_sla": 2,
+  "total": 4,
+  "no_sla": 3,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
   "mediana_geral": 0.6,
-  "leads_7d": 35,
-  "tickets_abertos": 268,
+  "leads_7d": 36,
+  "tickets_abertos": 269,
   "periodo_dias": 7
  },
  "atendentes": [
   {
    "nome": "FG Advogados - Isadora ",
-   "leads": 2,
+   "leads": 3,
    "mediana_min": 0.6
   }
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 3
+  "Direto/Indicacao": 4
  },
  "criativos": [],
  "areas": {
+  "Trabalhista": 1,
   "Nao identificada": 3
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 183,
-  "turnos": 810,
-  "respondidos": 810,
+  "grupos_ativos": 184,
+  "turnos": 814,
+  "respondidos": 814,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2.1,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 751,
+    "respostas": 755,
     "mediana_min": 2
    },
    {
@@ -88,19 +89,30 @@
   "lista": []
  },
  "agora": {
-  "fila": 183,
-  "abertos": 268,
+  "fila": 184,
+  "abertos": 269,
   "com_atendimento": 3,
   "online": 1,
   "offline": 3,
   "ausentes": 0,
-  "espera_media_s": 11220
+  "espera_media_s": 11169
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-09T15:43:16.312Z",
-  "min_sem_lead": 2
+  "ultimo_lead_at": "2026-12-09T15:46:06.352Z",
+  "min_sem_lead": 15
  },
  "leads": [
+  {
+   "nome": "Dra Claudia Fiorini Nunes",
+   "tel": "5511*****394",
+   "criado": "12:46",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 1,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Trabalhista"
+  },
   {
    "nome": "554195104916",
    "tel": "5541*****916",
