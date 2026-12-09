@@ -1,65 +1,56 @@
 {
- "gerado_em": "08/12/2026, 21:58",
- "data_ref": "08/12/2026",
+ "gerado_em": "09/12/2026, 07:13",
+ "data_ref": "09/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 6,
-  "no_sla": 1,
+  "total": 0,
+  "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
-  "pct_sla": 100,
-  "mediana_geral": 0.6,
-  "leads_7d": 42,
+  "pct_sla": 0,
+  "mediana_geral": null,
+  "leads_7d": 32,
   "tickets_abertos": 265,
   "periodo_dias": 7
  },
- "atendentes": [
-  {
-   "nome": "FG Advogados - Isadora ",
-   "leads": 1,
-   "mediana_min": 0.6
-  }
- ],
+ "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 6
+  "Direto/Indicacao": 0
  },
  "criativos": [],
- "areas": {
-  "Previdenciario": 1,
-  "Nao identificada": 5
- },
+ "areas": {},
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 197,
-  "turnos": 892,
-  "respondidos": 892,
+  "grupos_ativos": 173,
+  "turnos": 735,
+  "respondidos": 735,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
-  "mediana_min": 2.1,
+  "mediana_min": 2,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 827,
+    "respostas": 686,
     "mediana_min": 2
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 46,
-    "mediana_min": 18.3
-   },
-   {
-    "nome": "Tiago Bernardo",
-    "respostas": 10,
-    "mediana_min": 2.1
+    "respostas": 39,
+    "mediana_min": 8
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 8,
+    "respostas": 6,
     "mediana_min": 285
+   },
+   {
+    "nome": "Tiago Bernardo",
+    "respostas": 3,
+    "mediana_min": 2.1
    },
    {
     "nome": "—",
@@ -99,74 +90,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-08T22:20:12.562Z",
-  "min_sem_lead": 158
+  "min_sem_lead": 713
  },
- "leads": [
-  {
-   "nome": "Luana",
-   "tel": "5551*****950",
-   "criado": "10:07",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.6,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Previdenciario"
-  },
-  {
-   "nome": "Luciana Vieira",
-   "tel": "5532*****804",
-   "criado": "16:49",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "🥸",
-   "tel": "5511*****117",
-   "criado": "19:20",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Nathiele",
-   "tel": "5537*****426",
-   "criado": "11:06",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "ㅤCatia",
-   "tel": "5571*****211",
-   "criado": "09:49",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Cláudia Cristina Pereira",
-   "tel": "5517*****326",
-   "criado": "10:37",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  }
- ]
+ "leads": []
 }
