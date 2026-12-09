@@ -1,17 +1,17 @@
 {
- "gerado_em": "09/12/2026, 12:30",
+ "gerado_em": "09/12/2026, 12:45",
  "data_ref": "09/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 2,
+  "total": 3,
   "no_sla": 2,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
   "mediana_geral": 0.6,
-  "leads_7d": 34,
-  "tickets_abertos": 267,
+  "leads_7d": 35,
+  "tickets_abertos": 268,
   "periodo_dias": 7
  },
  "atendentes": [
@@ -23,26 +23,26 @@
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 2
+  "Direto/Indicacao": 3
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 2
+  "Nao identificada": 3
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 183,
-  "turnos": 807,
-  "respondidos": 807,
+  "turnos": 810,
+  "respondidos": 810,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2.1,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 748,
+    "respostas": 751,
     "mediana_min": 2
    },
    {
@@ -88,17 +88,17 @@
   "lista": []
  },
  "agora": {
-  "fila": 182,
-  "abertos": 267,
+  "fila": 183,
+  "abertos": 268,
   "com_atendimento": 3,
   "online": 1,
   "offline": 3,
   "ausentes": 0,
-  "espera_media_s": 11272
+  "espera_media_s": 11220
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-09T15:21:19.096Z",
-  "min_sem_lead": 9
+  "ultimo_lead_at": "2026-12-09T15:43:16.312Z",
+  "min_sem_lead": 2
  },
  "leads": [
   {
@@ -119,6 +119,17 @@
    "atendente": "FG Advogados - Isadora ",
    "espera_min": 0.6,
    "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
+  {
+   "nome": "Adilson",
+   "tel": "5521*****693",
+   "criado": "12:43",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
    "origem": "Direto/Indicacao",
    "criativo": null,
    "area": "Nao identificada"
