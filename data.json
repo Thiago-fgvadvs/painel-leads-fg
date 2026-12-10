@@ -1,5 +1,5 @@
 {
- "gerado_em": "10/12/2026, 12:06",
+ "gerado_em": "10/12/2026, 12:21",
  "data_ref": "10/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -27,23 +27,23 @@
  },
  "criativos": [],
  "areas": {
-  "Previdenciario": 1,
-  "Nao identificada": 4
+  "Nao identificada": 4,
+  "Previdenciario": 1
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 175,
-  "turnos": 762,
-  "respondidos": 762,
+  "turnos": 765,
+  "respondidos": 765,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2.1,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 697,
+    "respostas": 700,
     "mediana_min": 2.1
    },
    {
@@ -81,20 +81,9 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-10T14:27:56.531Z",
-  "min_sem_lead": 38
+  "min_sem_lead": 53
  },
  "leads": [
-  {
-   "nome": "Maicon Pretes",
-   "tel": "5527*****139",
-   "criado": "11:27",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.6,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Previdenciario"
-  },
   {
    "nome": "*-*",
    "tel": "5547*****212",
@@ -105,6 +94,17 @@
    "origem": "Direto/Indicacao",
    "criativo": null,
    "area": "Nao identificada"
+  },
+  {
+   "nome": "Maicon Pretes",
+   "tel": "5527*****139",
+   "criado": "11:27",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.6,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Previdenciario"
   },
   {
    "nome": "Lary Viana",
