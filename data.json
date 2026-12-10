@@ -1,27 +1,27 @@
 {
- "gerado_em": "10/12/2026, 08:19",
+ "gerado_em": "10/12/2026, 08:34",
  "data_ref": "10/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 2,
+  "total": 3,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 35,
+  "leads_7d": 36,
   "tickets_abertos": 269,
   "periodo_dias": 7
  },
  "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 2
+  "Direto/Indicacao": 3
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 2
+  "Nao identificada": 3
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
@@ -73,14 +73,25 @@
   "espera_media_s": 11169
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-10T09:12:55.221Z",
-  "min_sem_lead": 127
+  "ultimo_lead_at": "2026-12-10T11:22:40.265Z",
+  "min_sem_lead": 12
  },
  "leads": [
   {
    "nome": "Lary Viana",
    "tel": "5521*****476",
    "criado": "06:12",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
+  {
+   "nome": "Francy",
+   "tel": "5551*****091",
+   "criado": "08:22",
    "atendente": "—",
    "espera_min": null,
    "status": "RESOLVIDO",
