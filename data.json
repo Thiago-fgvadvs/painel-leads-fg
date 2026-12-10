@@ -1,16 +1,16 @@
 {
- "gerado_em": "10/12/2026, 17:22",
+ "gerado_em": "10/12/2026, 17:38",
  "data_ref": "10/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 6,
+  "total": 7,
   "no_sla": 2,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
   "mediana_geral": 0.6,
-  "leads_7d": 39,
+  "leads_7d": 40,
   "tickets_abertos": 275,
   "periodo_dias": 7
  },
@@ -23,27 +23,27 @@
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 6
+  "Direto/Indicacao": 7
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 5,
+  "Nao identificada": 6,
   "Previdenciario": 1
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 179,
-  "turnos": 802,
-  "respondidos": 802,
+  "grupos_ativos": 180,
+  "turnos": 803,
+  "respondidos": 803,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2.1,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 735,
+    "respostas": 736,
     "mediana_min": 2.1
    },
    {
@@ -80,8 +80,8 @@
   "espera_media_s": 10917
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-10T19:24:39.769Z",
-  "min_sem_lead": 58
+  "ultimo_lead_at": "2026-12-10T20:29:17.148Z",
+  "min_sem_lead": 9
  },
  "leads": [
   {
@@ -105,6 +105,17 @@
    "origem": "Direto/Indicacao",
    "criativo": null,
    "area": "Previdenciario"
+  },
+  {
+   "nome": "558399960531",
+   "tel": "5583*****531",
+   "criado": "17:29",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
   },
   {
    "nome": "Neta",
