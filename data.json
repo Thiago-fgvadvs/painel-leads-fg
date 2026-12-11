@@ -1,48 +1,48 @@
 {
- "gerado_em": "11/12/2026, 14:26",
+ "gerado_em": "11/12/2026, 14:41",
  "data_ref": "11/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 3,
+  "total": 4,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 36,
+  "leads_7d": 37,
   "tickets_abertos": 277,
   "periodo_dias": 7
  },
  "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 3
+  "Direto/Indicacao": 4
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 3
+  "Nao identificada": 4
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 172,
-  "turnos": 693,
-  "respondidos": 693,
+  "turnos": 696,
+  "respondidos": 696,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
   "mediana_min": 2.1,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 631,
+    "respostas": 633,
     "mediana_min": 2.1
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 57,
-    "mediana_min": 5.8
+    "respostas": 58,
+    "mediana_min": 5.3
    },
    {
     "nome": "FG Advogados - Isadora ",
@@ -73,10 +73,21 @@
   "espera_media_s": 10820
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-11T13:27:02.662Z",
-  "min_sem_lead": 240
+  "ultimo_lead_at": "2026-12-11T17:29:33.457Z",
+  "min_sem_lead": 12
  },
  "leads": [
+  {
+   "nome": "Ana Paula",
+   "tel": "5547*****652",
+   "criado": "14:29",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
   {
    "nome": "558491515840",
    "tel": "5584*****840",
