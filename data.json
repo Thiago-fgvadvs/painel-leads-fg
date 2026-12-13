@@ -1,26 +1,28 @@
 {
- "gerado_em": "13/12/2026, 15:19",
+ "gerado_em": "13/12/2026, 15:34",
  "data_ref": "13/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 0,
+  "total": 1,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 28,
+  "leads_7d": 29,
   "tickets_abertos": 278,
   "periodo_dias": 7
  },
  "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 0
+  "Direto/Indicacao": 1
  },
  "criativos": [],
- "areas": {},
+ "areas": {
+  "Nao identificada": 1
+ },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
@@ -71,8 +73,20 @@
   "espera_media_s": 10771
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-13T00:36:51.473Z",
-  "min_sem_lead": 1063
+  "ultimo_lead_at": "2026-12-13T18:22:41.027Z",
+  "min_sem_lead": 12
  },
- "leads": []
+ "leads": [
+  {
+   "nome": "Lia🍀",
+   "tel": "5511*****193",
+   "criado": "15:22",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  }
+ ]
 }
