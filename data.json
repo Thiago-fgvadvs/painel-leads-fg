@@ -1,26 +1,33 @@
 {
- "gerado_em": "12/12/2026, 21:32",
+ "gerado_em": "12/12/2026, 21:47",
  "data_ref": "12/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 1,
+  "total": 2,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
-  "fora_horario": 0,
+  "fora_horario": 1,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 32,
-  "tickets_abertos": 277,
+  "leads_7d": 33,
+  "tickets_abertos": 278,
   "periodo_dias": 7
  },
- "atendentes": [],
+ "atendentes": [
+  {
+   "nome": "FG Advogados - Isadora ",
+   "leads": 1,
+   "mediana_min": null
+  }
+ ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 1
+  "Direto/Indicacao": 2
  },
  "criativos": [],
  "areas": {
+  "Previdenciario": 1,
   "Nao identificada": 1
  },
  "sem_resposta_lista": [],
@@ -64,19 +71,30 @@
   "lista": []
  },
  "agora": {
-  "fila": 192,
-  "abertos": 277,
+  "fila": 193,
+  "abertos": 278,
   "com_atendimento": 3,
   "online": 1,
   "offline": 3,
   "ausentes": 0,
-  "espera_media_s": 10820
+  "espera_media_s": 10771
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-12T18:53:13.585Z",
-  "min_sem_lead": 339
+  "ultimo_lead_at": "2026-12-13T00:36:51.473Z",
+  "min_sem_lead": 11
  },
  "leads": [
+  {
+   "nome": ".",
+   "tel": "5511*****083",
+   "criado": "21:36",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.7,
+   "status": "FORA_HORARIO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Previdenciario"
+  },
   {
    "nome": "Selenita",
    "tel": "5567*****476",
