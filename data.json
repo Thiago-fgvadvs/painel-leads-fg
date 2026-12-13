@@ -1,27 +1,27 @@
 {
- "gerado_em": "13/12/2026, 15:34",
+ "gerado_em": "13/12/2026, 15:49",
  "data_ref": "13/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 1,
+  "total": 2,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 29,
+  "leads_7d": 30,
   "tickets_abertos": 278,
   "periodo_dias": 7
  },
  "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 1
+  "Direto/Indicacao": 2
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 1
+  "Nao identificada": 2
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
@@ -73,14 +73,25 @@
   "espera_media_s": 10771
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-13T18:22:41.027Z",
-  "min_sem_lead": 12
+  "ultimo_lead_at": "2026-12-13T18:40:33.826Z",
+  "min_sem_lead": 9
  },
  "leads": [
   {
    "nome": "Lia🍀",
    "tel": "5511*****193",
    "criado": "15:22",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
+  {
+   "nome": "Elda Freire",
+   "tel": "5579*****329",
+   "criado": "15:40",
    "atendente": "—",
    "espera_min": null,
    "status": "RESOLVIDO",
