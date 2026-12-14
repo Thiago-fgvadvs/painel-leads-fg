@@ -1,5 +1,5 @@
 {
- "gerado_em": "14/12/2026, 16:25",
+ "gerado_em": "14/12/2026, 16:40",
  "data_ref": "14/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -38,16 +38,16 @@
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 167,
-  "turnos": 629,
-  "respondidos": 629,
-  "sem_resposta": 0,
-  "sem_resposta_grupos": 0,
+  "grupos_ativos": 169,
+  "turnos": 633,
+  "respondidos": 632,
+  "sem_resposta": 1,
+  "sem_resposta_grupos": 1,
   "mediana_min": 2.2,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 543,
+    "respostas": 546,
     "mediana_min": 2.2
    },
    {
@@ -61,12 +61,26 @@
     "mediana_min": 1433.3
    }
   ],
-  "sem_resposta_lista": []
+  "sem_resposta_lista": [
+   {
+    "grupo": "R.G.D.S x NOVAMED",
+    "dia": "14/12",
+    "desde": "16:31",
+    "ts": 1797276705401
+   }
+  ]
  },
  "pendencias": {
   "dias": 7,
   "leads": [],
-  "grupos": []
+  "grupos": [
+   {
+    "grupo": "R.G.D.S x NOVAMED",
+    "dia": "14/12",
+    "desde": "16:31",
+    "ts": 1797276705401
+   }
+  ]
  },
  "contratos": {
   "dias": 7,
@@ -85,7 +99,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-14T09:09:33.514Z",
-  "min_sem_lead": 616
+  "min_sem_lead": 631
  },
  "leads": [
   {
