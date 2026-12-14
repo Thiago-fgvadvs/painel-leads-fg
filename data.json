@@ -1,53 +1,64 @@
 {
- "gerado_em": "13/12/2026, 21:50",
- "data_ref": "13/12/2026",
+ "gerado_em": "14/12/2026, 07:05",
+ "data_ref": "14/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 2,
+  "total": 1,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
-  "fora_horario": 0,
+  "fora_horario": 1,
   "pct_sla": 0,
   "mediana_geral": null,
   "leads_7d": 30,
-  "tickets_abertos": 278,
+  "tickets_abertos": 279,
   "periodo_dias": 7
  },
- "atendentes": [],
+ "atendentes": [
+  {
+   "nome": "FG Advogados - Isadora ",
+   "leads": 1,
+   "mediana_min": null
+  }
+ ],
  "origem": {
-  "Anuncio": 0,
-  "Direto/Indicacao": 2
+  "Anuncio": 1,
+  "Direto/Indicacao": 0
  },
- "criativos": [],
+ "criativos": [
+  {
+   "url": "fb.me/4YfB6dLQ7",
+   "leads": 1
+  }
+ ],
  "areas": {
-  "Nao identificada": 2
+  "Nao identificada": 1
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 175,
-  "turnos": 700,
-  "respondidos": 700,
+  "grupos_ativos": 150,
+  "turnos": 500,
+  "respondidos": 500,
   "sem_resposta": 0,
   "sem_resposta_grupos": 0,
-  "mediana_min": 2.1,
+  "mediana_min": 2.2,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 637,
+    "respostas": 457,
     "mediana_min": 2.1
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 58,
-    "mediana_min": 5.3
+    "respostas": 39,
+    "mediana_min": 8
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 5,
-    "mediana_min": 626.7
+    "respostas": 4,
+    "mediana_min": 1027.5
    }
   ],
   "sem_resposta_lista": []
@@ -64,39 +75,28 @@
   "lista": []
  },
  "agora": {
-  "fila": 193,
-  "abertos": 278,
+  "fila": 194,
+  "abertos": 279,
   "com_atendimento": 3,
   "online": 1,
   "offline": 3,
   "ausentes": 0,
-  "espera_media_s": 10771
+  "espera_media_s": 10724
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-13T18:40:33.826Z",
-  "min_sem_lead": 370
+  "ultimo_lead_at": "2026-12-14T09:09:33.514Z",
+  "min_sem_lead": 56
  },
  "leads": [
   {
-   "nome": "Lia🍀",
-   "tel": "5511*****193",
-   "criado": "15:22",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Elda Freire",
-   "tel": "5579*****329",
-   "criado": "15:40",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
+   "nome": "Auda Maria",
+   "tel": "5587*****116",
+   "criado": "06:09",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.7,
+   "status": "FORA_HORARIO",
+   "origem": "Anuncio",
+   "criativo": "fb.me/4YfB6dLQ7",
    "area": "Nao identificada"
   }
  ]
