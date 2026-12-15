@@ -1,64 +1,51 @@
 {
- "gerado_em": "14/12/2026, 21:57",
- "data_ref": "14/12/2026",
+ "gerado_em": "15/12/2026, 07:12",
+ "data_ref": "15/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 1,
+  "total": 0,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
-  "fora_horario": 1,
+  "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 30,
+  "leads_7d": 24,
   "tickets_abertos": 280,
   "periodo_dias": 7
  },
- "atendentes": [
-  {
-   "nome": "FG Advogados - Isadora ",
-   "leads": 1,
-   "mediana_min": null
-  }
- ],
+ "atendentes": [],
  "origem": {
-  "Anuncio": 1,
+  "Anuncio": 0,
   "Direto/Indicacao": 0
  },
- "criativos": [
-  {
-   "url": "fb.me/4YfB6dLQ7",
-   "leads": 1
-  }
- ],
- "areas": {
-  "Nao identificada": 1
- },
+ "criativos": [],
+ "areas": {},
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 170,
-  "turnos": 651,
-  "respondidos": 650,
+  "grupos_ativos": 150,
+  "turnos": 489,
+  "respondidos": 488,
   "sem_resposta": 1,
   "sem_resposta_grupos": 1,
   "mediana_min": 2.2,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 561,
+    "respostas": 414,
     "mediana_min": 2.2
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 81,
-    "mediana_min": 4
+    "respostas": 67,
+    "mediana_min": 3.8
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 8,
-    "mediana_min": 1433.3
+    "respostas": 7,
+    "mediana_min": 3506.1
    }
   ],
   "sem_resposta_lista": [
@@ -99,19 +86,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-14T09:09:33.514Z",
-  "min_sem_lead": 948
+  "min_sem_lead": 1503
  },
- "leads": [
-  {
-   "nome": "Auda Maria",
-   "tel": "5587*****116",
-   "criado": "06:09",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.7,
-   "status": "FORA_HORARIO",
-   "origem": "Anuncio",
-   "criativo": "fb.me/4YfB6dLQ7",
-   "area": "Nao identificada"
-  }
- ]
+ "leads": []
 }
