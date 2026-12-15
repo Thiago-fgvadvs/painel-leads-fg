@@ -1,16 +1,16 @@
 {
- "gerado_em": "15/12/2026, 18:53",
+ "gerado_em": "15/12/2026, 19:08",
  "data_ref": "15/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 6,
+  "total": 7,
   "no_sla": 5,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
   "mediana_geral": 0.7,
-  "leads_7d": 30,
+  "leads_7d": 31,
   "tickets_abertos": 286,
   "periodo_dias": 7
  },
@@ -23,12 +23,12 @@
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 6
+  "Direto/Indicacao": 7
  },
  "criativos": [],
  "areas": {
   "Trabalhista": 2,
-  "Nao identificada": 3,
+  "Nao identificada": 4,
   "Previdenciario": 1
  },
  "sem_resposta_lista": [],
@@ -95,8 +95,8 @@
   "espera_media_s": 15106
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-15T20:57:13.337Z",
-  "min_sem_lead": 56
+  "ultimo_lead_at": "2026-12-15T22:08:06.641Z",
+  "min_sem_lead": 0
  },
  "leads": [
   {
@@ -158,6 +158,17 @@
    "nome": "Renato",
    "tel": "5543*****863",
    "criado": "12:53",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
+  {
+   "nome": "Jurema",
+   "tel": "5512*****850",
+   "criado": "19:08",
    "atendente": "—",
    "espera_min": null,
    "status": "RESOLVIDO",
