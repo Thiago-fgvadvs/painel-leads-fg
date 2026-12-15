@@ -1,36 +1,44 @@
 {
- "gerado_em": "15/12/2026, 10:34",
+ "gerado_em": "15/12/2026, 10:49",
  "data_ref": "15/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 0,
-  "no_sla": 0,
+  "total": 1,
+  "no_sla": 1,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
-  "pct_sla": 0,
-  "mediana_geral": null,
-  "leads_7d": 24,
-  "tickets_abertos": 280,
+  "pct_sla": 100,
+  "mediana_geral": 1.2,
+  "leads_7d": 25,
+  "tickets_abertos": 281,
   "periodo_dias": 7
  },
- "atendentes": [],
+ "atendentes": [
+  {
+   "nome": "FG Advogados - Isadora ",
+   "leads": 1,
+   "mediana_min": 1.2
+  }
+ ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 0
+  "Direto/Indicacao": 1
  },
  "criativos": [],
- "areas": {},
+ "areas": {
+  "Nao identificada": 1
+ },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 154,
-  "turnos": 504,
-  "respondidos": 503,
+  "turnos": 507,
+  "respondidos": 506,
   "sem_resposta": 1,
   "sem_resposta_grupos": 1,
-  "mediana_min": 2.2,
+  "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
@@ -39,8 +47,8 @@
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 69,
-    "mediana_min": 4
+    "respostas": 72,
+    "mediana_min": 4.8
    },
    {
     "nome": "FG Advogados - Isadora ",
@@ -76,17 +84,29 @@
   "lista": []
  },
  "agora": {
-  "fila": 194,
-  "abertos": 280,
+  "fila": 195,
+  "abertos": 281,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
   "ausentes": 0,
-  "espera_media_s": 12856
+  "espera_media_s": 12800
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-14T09:09:33.514Z",
-  "min_sem_lead": 1705
+  "ultimo_lead_at": "2026-12-15T13:35:39.090Z",
+  "min_sem_lead": 14
  },
- "leads": []
+ "leads": [
+  {
+   "nome": "Lucas Vencato",
+   "tel": "5553*****581",
+   "criado": "10:35",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 1.2,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  }
+ ]
 }
