@@ -1,49 +1,49 @@
 {
- "gerado_em": "16/12/2026, 12:57",
+ "gerado_em": "16/12/2026, 13:12",
  "data_ref": "16/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 2,
-  "no_sla": 1,
+  "total": 3,
+  "no_sla": 2,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 1,
   "pct_sla": 100,
-  "mediana_geral": 0.7,
-  "leads_7d": 27,
-  "tickets_abertos": 290,
+  "mediana_geral": 0.6,
+  "leads_7d": 28,
+  "tickets_abertos": 291,
   "periodo_dias": 7
  },
  "atendentes": [
   {
    "nome": "FG Advogados - Isadora ",
-   "leads": 2,
-   "mediana_min": 0.7
+   "leads": 3,
+   "mediana_min": 0.6
   }
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 2
+  "Direto/Indicacao": 3
  },
  "criativos": [],
  "areas": {
-  "Trabalhista": 1,
-  "Nao identificada": 1
+  "Nao identificada": 2,
+  "Trabalhista": 1
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 154,
-  "turnos": 551,
-  "respondidos": 550,
+  "turnos": 553,
+  "respondidos": 552,
   "sem_resposta": 1,
   "sem_resposta_grupos": 1,
   "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 437,
+    "respostas": 439,
     "mediana_min": 2.3
    },
    {
@@ -85,19 +85,30 @@
   "lista": []
  },
  "agora": {
-  "fila": 204,
-  "abertos": 290,
+  "fila": 205,
+  "abertos": 291,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
   "ausentes": 0,
-  "espera_media_s": 14853
+  "espera_media_s": 14791
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-16T11:36:50.549Z",
-  "min_sem_lead": 261
+  "ultimo_lead_at": "2026-12-16T16:06:41.072Z",
+  "min_sem_lead": 6
  },
  "leads": [
+  {
+   "nome": "Alemp Tecnologia e Inovação",
+   "tel": "5511*****939",
+   "criado": "13:06",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.6,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
   {
    "nome": "Yolanda",
    "tel": "5534*****927",
