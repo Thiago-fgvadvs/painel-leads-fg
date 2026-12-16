@@ -1,27 +1,36 @@
 {
- "gerado_em": "16/12/2026, 07:24",
+ "gerado_em": "16/12/2026, 07:40",
  "data_ref": "16/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 0,
+  "total": 1,
   "no_sla": 0,
   "fora_sla": 0,
-  "sem_resposta": 0,
+  "sem_resposta": 1,
   "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 25,
-  "tickets_abertos": 287,
+  "leads_7d": 26,
+  "tickets_abertos": 288,
   "periodo_dias": 7
  },
  "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 0
+  "Direto/Indicacao": 1
  },
  "criativos": [],
- "areas": {},
- "sem_resposta_lista": [],
+ "areas": {
+  "Trabalhista": 1
+ },
+ "sem_resposta_lista": [
+  {
+   "nome": "Yolanda",
+   "tel": "5534*****927",
+   "criado": "07:39",
+   "area": "Trabalhista"
+  }
+ ],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
@@ -59,7 +68,15 @@
  },
  "pendencias": {
   "dias": 7,
-  "leads": [],
+  "leads": [
+   {
+    "nome": "Yolanda",
+    "tel": "5534*****927",
+    "dia": "16/12",
+    "desde": "07:39",
+    "ts": 1797417546597
+   }
+  ],
   "grupos": [
    {
     "grupo": "R.G.D.S x NOVAMED",
@@ -76,8 +93,8 @@
   "lista": []
  },
  "agora": {
-  "fila": 201,
-  "abertos": 287,
+  "fila": 202,
+  "abertos": 288,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
@@ -85,8 +102,20 @@
   "espera_media_s": 15042
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-15T22:08:06.641Z",
-  "min_sem_lead": 737
+  "ultimo_lead_at": "2026-12-16T10:39:06.597Z",
+  "min_sem_lead": 1
  },
- "leads": []
+ "leads": [
+  {
+   "nome": "Yolanda",
+   "tel": "5534*****927",
+   "criado": "07:39",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "SEM_RESPOSTA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Trabalhista"
+  }
+ ]
 }
