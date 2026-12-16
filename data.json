@@ -1,5 +1,5 @@
 {
- "gerado_em": "16/12/2026, 09:56",
+ "gerado_em": "16/12/2026, 10:11",
  "data_ref": "16/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -27,23 +27,23 @@
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 1,
-  "Trabalhista": 1
+  "Trabalhista": 1,
+  "Nao identificada": 1
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 150,
-  "turnos": 513,
-  "respondidos": 512,
+  "turnos": 516,
+  "respondidos": 515,
   "sem_resposta": 1,
   "sem_resposta_grupos": 1,
   "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 411,
+    "respostas": 414,
     "mediana_min": 2.3
    },
    {
@@ -95,20 +95,9 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-16T11:36:50.549Z",
-  "min_sem_lead": 79
+  "min_sem_lead": 94
  },
  "leads": [
-  {
-   "nome": "• Naiara •",
-   "tel": "5511*****006",
-   "criado": "08:36",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.7,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
   {
    "nome": "Yolanda",
    "tel": "5534*****927",
@@ -119,6 +108,17 @@
    "origem": "Direto/Indicacao",
    "criativo": null,
    "area": "Trabalhista"
+  },
+  {
+   "nome": "• Naiara •",
+   "tel": "5511*****006",
+   "criado": "08:36",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.7,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
   }
  ]
 }
