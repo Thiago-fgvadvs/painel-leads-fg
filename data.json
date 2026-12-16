@@ -1,5 +1,5 @@
 {
- "gerado_em": "16/12/2026, 14:58",
+ "gerado_em": "16/12/2026, 15:13",
  "data_ref": "16/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -27,23 +27,23 @@
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 2,
-  "Trabalhista": 1
+  "Trabalhista": 1,
+  "Nao identificada": 2
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 157,
-  "turnos": 564,
-  "respondidos": 563,
+  "turnos": 565,
+  "respondidos": 564,
   "sem_resposta": 1,
   "sem_resposta_grupos": 1,
   "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 447,
+    "respostas": 448,
     "mediana_min": 2.3
    },
    {
@@ -95,20 +95,9 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-16T16:06:41.072Z",
-  "min_sem_lead": 112
+  "min_sem_lead": 127
  },
  "leads": [
-  {
-   "nome": "Alemp Tecnologia e Inovação",
-   "tel": "5511*****939",
-   "criado": "13:06",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.6,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
   {
    "nome": "Yolanda",
    "tel": "5534*****927",
@@ -119,6 +108,17 @@
    "origem": "Direto/Indicacao",
    "criativo": null,
    "area": "Trabalhista"
+  },
+  {
+   "nome": "Alemp Tecnologia e Inovação",
+   "tel": "5511*****939",
+   "criado": "13:06",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.6,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
   },
   {
    "nome": "• Naiara •",
