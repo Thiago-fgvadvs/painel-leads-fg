@@ -1,46 +1,54 @@
 {
- "gerado_em": "17/12/2026, 10:32",
+ "gerado_em": "17/12/2026, 10:48",
  "data_ref": "17/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 0,
-  "no_sla": 0,
+  "total": 1,
+  "no_sla": 1,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
-  "pct_sla": 0,
-  "mediana_geral": null,
-  "leads_7d": 20,
-  "tickets_abertos": 292,
+  "pct_sla": 100,
+  "mediana_geral": 1.1,
+  "leads_7d": 21,
+  "tickets_abertos": 293,
   "periodo_dias": 7
  },
- "atendentes": [],
+ "atendentes": [
+  {
+   "nome": "FG Advogados - Isadora ",
+   "leads": 1,
+   "mediana_min": 1.1
+  }
+ ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 0
+  "Direto/Indicacao": 1
  },
  "criativos": [],
- "areas": {},
+ "areas": {
+  "Nao identificada": 1
+ },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 144,
-  "turnos": 500,
-  "respondidos": 499,
+  "grupos_ativos": 145,
+  "turnos": 506,
+  "respondidos": 505,
   "sem_resposta": 1,
   "sem_resposta_grupos": 1,
   "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 380,
+    "respostas": 382,
     "mediana_min": 2.3
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 110,
-    "mediana_min": 5.1
+    "respostas": 114,
+    "mediana_min": 5.6
    },
    {
     "nome": "FG Advogados - Isadora ",
@@ -76,17 +84,29 @@
   "lista": []
  },
  "agora": {
-  "fila": 205,
-  "abertos": 292,
+  "fila": 206,
+  "abertos": 293,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
   "ausentes": 0,
-  "espera_media_s": 14729
+  "espera_media_s": 14668
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-16T16:06:41.072Z",
-  "min_sem_lead": 1286
+  "ultimo_lead_at": "2026-12-17T13:39:56.710Z",
+  "min_sem_lead": 8
  },
- "leads": []
+ "leads": [
+  {
+   "nome": "DG",
+   "tel": "5547*****104",
+   "criado": "10:39",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 1.1,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  }
+ ]
 }
