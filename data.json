@@ -1,5 +1,5 @@
 {
- "gerado_em": "17/12/2026, 12:49",
+ "gerado_em": "17/12/2026, 13:04",
  "data_ref": "17/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -33,16 +33,16 @@
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 147,
-  "turnos": 523,
-  "respondidos": 522,
-  "sem_resposta": 1,
-  "sem_resposta_grupos": 1,
+  "grupos_ativos": 148,
+  "turnos": 526,
+  "respondidos": 524,
+  "sem_resposta": 2,
+  "sem_resposta_grupos": 2,
   "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 394,
+    "respostas": 396,
     "mediana_min": 2.3
    },
    {
@@ -57,6 +57,12 @@
    }
   ],
   "sem_resposta_lista": [
+   {
+    "grupo": "A.M.L x FOOD BRANDS INDUSTRIA DE PRODUTOS ALIMENTICIOS S/A",
+    "dia": "17/12",
+    "desde": "12:49",
+    "ts": 1797522585700
+   },
    {
     "grupo": "R.G.D.S x NOVAMED",
     "dia": "14/12",
@@ -74,6 +80,12 @@
     "dia": "14/12",
     "desde": "17:46",
     "ts": 1797281200437
+   },
+   {
+    "grupo": "A.M.L x FOOD BRANDS INDUSTRIA DE PRODUTOS ALIMENTICIOS S/A",
+    "dia": "17/12",
+    "desde": "12:49",
+    "ts": 1797522585700
    }
   ]
  },
@@ -87,14 +99,14 @@
   "fila": 207,
   "abertos": 294,
   "com_atendimento": 3,
-  "online": 2,
-  "offline": 2,
+  "online": 3,
+  "offline": 1,
   "ausentes": 0,
   "espera_media_s": 14608
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-17T13:39:56.710Z",
-  "min_sem_lead": 129
+  "min_sem_lead": 144
  },
  "leads": [
   {
