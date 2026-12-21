@@ -1,5 +1,5 @@
 {
- "gerado_em": "21/12/2026, 17:01",
+ "gerado_em": "21/12/2026, 17:16",
  "data_ref": "21/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -32,23 +32,23 @@
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 4,
-  "Trabalhista": 1
+  "Trabalhista": 1,
+  "Nao identificada": 4
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 140,
-  "turnos": 497,
-  "respondidos": 494,
+  "turnos": 498,
+  "respondidos": 495,
   "sem_resposta": 3,
   "sem_resposta_grupos": 3,
   "mediana_min": 2.5,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 346,
+    "respostas": 347,
     "mediana_min": 2.3
    },
    {
@@ -134,9 +134,20 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-21T19:58:43.430Z",
-  "min_sem_lead": 3
+  "min_sem_lead": 18
  },
  "leads": [
+  {
+   "nome": "Meg",
+   "tel": "5511*****164",
+   "criado": "16:07",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.9,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Trabalhista"
+  },
   {
    "nome": "Gabriel Alves",
    "tel": "5511*****301",
@@ -158,17 +169,6 @@
    "origem": "Direto/Indicacao",
    "criativo": null,
    "area": "Nao identificada"
-  },
-  {
-   "nome": "Meg",
-   "tel": "5511*****164",
-   "criado": "16:07",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.9,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Trabalhista"
   },
   {
    "nome": "Eduarda",
