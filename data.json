@@ -1,24 +1,24 @@
 {
- "gerado_em": "21/12/2026, 16:46",
+ "gerado_em": "21/12/2026, 17:01",
  "data_ref": "21/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 4,
-  "no_sla": 3,
+  "total": 5,
+  "no_sla": 4,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
   "mediana_geral": 0.8,
-  "leads_7d": 18,
-  "tickets_abertos": 235,
+  "leads_7d": 19,
+  "tickets_abertos": 236,
   "periodo_dias": 7
  },
  "atendentes": [
   {
    "nome": "FG Advogados - Isadora ",
-   "leads": 2,
-   "mediana_min": 0.9
+   "leads": 3,
+   "mediana_min": 0.8
   },
   {
    "nome": "Tiago Bernardo",
@@ -28,11 +28,11 @@
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 4
+  "Direto/Indicacao": 5
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 3,
+  "Nao identificada": 4,
   "Trabalhista": 1
  },
  "sem_resposta_lista": [],
@@ -124,19 +124,30 @@
   "lista": []
  },
  "agora": {
-  "fila": 196,
-  "abertos": 235,
+  "fila": 197,
+  "abertos": 236,
   "com_atendimento": 3,
-  "online": 3,
-  "offline": 1,
+  "online": 2,
+  "offline": 2,
   "ausentes": 0,
-  "espera_media_s": 12782
+  "espera_media_s": 12716
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-21T19:07:48.409Z",
-  "min_sem_lead": 38
+  "ultimo_lead_at": "2026-12-21T19:58:43.430Z",
+  "min_sem_lead": 3
  },
  "leads": [
+  {
+   "nome": "Gabriel Alves",
+   "tel": "5511*****301",
+   "criado": "16:58",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.7,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
   {
    "nome": "Jesus",
    "tel": "5516*****389",
