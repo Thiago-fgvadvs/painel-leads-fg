@@ -1,27 +1,33 @@
 {
- "gerado_em": "21/12/2026, 13:44",
+ "gerado_em": "21/12/2026, 13:59",
  "data_ref": "21/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 1,
-  "no_sla": 0,
+  "total": 2,
+  "no_sla": 1,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
-  "pct_sla": 0,
-  "mediana_geral": null,
-  "leads_7d": 15,
-  "tickets_abertos": 228,
+  "pct_sla": 100,
+  "mediana_geral": 0.8,
+  "leads_7d": 16,
+  "tickets_abertos": 229,
   "periodo_dias": 7
  },
- "atendentes": [],
+ "atendentes": [
+  {
+   "nome": "FG Advogados - Isadora ",
+   "leads": 1,
+   "mediana_min": 0.8
+  }
+ ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 1
+  "Direto/Indicacao": 2
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 1
+  "Nao identificada": 2
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
@@ -88,19 +94,30 @@
   "lista": []
  },
  "agora": {
-  "fila": 192,
-  "abertos": 228,
+  "fila": 193,
+  "abertos": 229,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
   "ausentes": 0,
-  "espera_media_s": 13052
+  "espera_media_s": 12983
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-21T15:41:31.762Z",
-  "min_sem_lead": 63
+  "ultimo_lead_at": "2026-12-21T16:56:20.350Z",
+  "min_sem_lead": 3
  },
  "leads": [
+  {
+   "nome": "Eduarda",
+   "tel": "5511*****248",
+   "criado": "13:56",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.8,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
   {
    "nome": "Olha Eu Aqui Dinovo...",
    "tel": "5579*****108",
