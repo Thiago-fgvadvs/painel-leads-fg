@@ -1,53 +1,54 @@
 {
- "gerado_em": "21/12/2026, 16:00",
+ "gerado_em": "21/12/2026, 16:15",
  "data_ref": "21/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 3,
-  "no_sla": 2,
+  "total": 4,
+  "no_sla": 3,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
-  "mediana_geral": 0.5,
-  "leads_7d": 17,
-  "tickets_abertos": 232,
+  "mediana_geral": 0.8,
+  "leads_7d": 18,
+  "tickets_abertos": 235,
   "periodo_dias": 7
  },
  "atendentes": [
   {
+   "nome": "FG Advogados - Isadora ",
+   "leads": 2,
+   "mediana_min": 0.9
+  },
+  {
    "nome": "Tiago Bernardo",
    "leads": 1,
    "mediana_min": 0.2
-  },
-  {
-   "nome": "FG Advogados - Isadora ",
-   "leads": 1,
-   "mediana_min": 0.8
   }
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 3
+  "Direto/Indicacao": 4
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 3
+  "Nao identificada": 3,
+  "Trabalhista": 1
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 140,
-  "turnos": 484,
-  "respondidos": 482,
+  "turnos": 486,
+  "respondidos": 484,
   "sem_resposta": 2,
   "sem_resposta_grupos": 2,
   "mediana_min": 2.5,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 341,
+    "respostas": 343,
     "mediana_min": 2.3
    },
    {
@@ -111,21 +112,21 @@
   "lista": []
  },
  "agora": {
-  "fila": 194,
-  "abertos": 232,
+  "fila": 196,
+  "abertos": 235,
   "com_atendimento": 3,
-  "online": 2,
-  "offline": 2,
+  "online": 3,
+  "offline": 1,
   "ausentes": 0,
-  "espera_media_s": 12916
+  "espera_media_s": 12782
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-21T18:08:04.009Z",
-  "min_sem_lead": 53
+  "ultimo_lead_at": "2026-12-21T19:07:48.409Z",
+  "min_sem_lead": 8
  },
  "leads": [
   {
-   "nome": "Jesus (Indicação de Alan Barbosa)",
+   "nome": "Jesus",
    "tel": "5516*****389",
    "criado": "15:08",
    "atendente": "Tiago Bernardo",
@@ -134,6 +135,17 @@
    "origem": "Direto/Indicacao",
    "criativo": null,
    "area": "Nao identificada"
+  },
+  {
+   "nome": "Meg",
+   "tel": "5511*****164",
+   "criado": "16:07",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.9,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Trabalhista"
   },
   {
    "nome": "Eduarda",
