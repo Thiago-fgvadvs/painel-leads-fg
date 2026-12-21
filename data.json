@@ -1,5 +1,5 @@
 {
- "gerado_em": "21/12/2026, 14:30",
+ "gerado_em": "21/12/2026, 14:45",
  "data_ref": "21/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -33,11 +33,11 @@
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 138,
-  "turnos": 471,
+  "grupos_ativos": 139,
+  "turnos": 472,
   "respondidos": 470,
-  "sem_resposta": 1,
-  "sem_resposta_grupos": 1,
+  "sem_resposta": 2,
+  "sem_resposta_grupos": 2,
   "mediana_min": 2.5,
   "atendentes": [
    {
@@ -68,6 +68,12 @@
   ],
   "sem_resposta_lista": [
    {
+    "grupo": "A.J.P.B",
+    "dia": "21/12",
+    "desde": "14:41",
+    "ts": 1797874884396
+   },
+   {
     "grupo": "R.G.D.S x NOVAMED",
     "dia": "18/12",
     "desde": "19:16",
@@ -84,6 +90,12 @@
     "dia": "18/12",
     "desde": "19:16",
     "ts": 1797632188459
+   },
+   {
+    "grupo": "A.J.P.B",
+    "dia": "21/12",
+    "desde": "14:41",
+    "ts": 1797874884396
    }
   ]
  },
@@ -104,7 +116,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-21T16:56:20.350Z",
-  "min_sem_lead": 34
+  "min_sem_lead": 49
  },
  "leads": [
   {
