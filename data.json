@@ -1,20 +1,25 @@
 {
- "gerado_em": "21/12/2026, 15:00",
+ "gerado_em": "21/12/2026, 15:15",
  "data_ref": "21/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 2,
-  "no_sla": 1,
+  "total": 3,
+  "no_sla": 2,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 100,
-  "mediana_geral": 0.8,
-  "leads_7d": 16,
-  "tickets_abertos": 230,
+  "mediana_geral": 0.5,
+  "leads_7d": 17,
+  "tickets_abertos": 231,
   "periodo_dias": 7
  },
  "atendentes": [
+  {
+   "nome": "Tiago Bernardo",
+   "leads": 1,
+   "mediana_min": 0.2
+  },
   {
    "nome": "FG Advogados - Isadora ",
    "leads": 1,
@@ -23,32 +28,32 @@
  ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 2
+  "Direto/Indicacao": 3
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 2
+  "Nao identificada": 3
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 139,
-  "turnos": 474,
-  "respondidos": 472,
-  "sem_resposta": 2,
-  "sem_resposta_grupos": 2,
+  "turnos": 477,
+  "respondidos": 474,
+  "sem_resposta": 3,
+  "sem_resposta_grupos": 3,
   "mediana_min": 2.5,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 332,
+    "respostas": 333,
     "mediana_min": 2.3
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 92,
-    "mediana_min": 11.1
+    "respostas": 93,
+    "mediana_min": 11.2
    },
    {
     "nome": "Tiago Bernardo",
@@ -74,6 +79,12 @@
     "ts": 1797874884396
    },
    {
+    "grupo": "S.B.D.S x COOPERATIVA CENTRAL AURORA ALIMENTOS",
+    "dia": "21/12",
+    "desde": "15:07",
+    "ts": 1797876448413
+   },
+   {
     "grupo": "R.G.D.S x NOVAMED",
     "dia": "18/12",
     "desde": "19:16",
@@ -96,6 +107,12 @@
     "dia": "21/12",
     "desde": "14:41",
     "ts": 1797874884396
+   },
+   {
+    "grupo": "S.B.D.S x COOPERATIVA CENTRAL AURORA ALIMENTOS",
+    "dia": "21/12",
+    "desde": "15:07",
+    "ts": 1797876448413
    }
   ]
  },
@@ -107,7 +124,7 @@
  },
  "agora": {
   "fila": 193,
-  "abertos": 230,
+  "abertos": 231,
   "com_atendimento": 3,
   "online": 3,
   "offline": 1,
@@ -115,10 +132,21 @@
   "espera_media_s": 12983
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-21T16:56:20.350Z",
-  "min_sem_lead": 64
+  "ultimo_lead_at": "2026-12-21T18:08:04.009Z",
+  "min_sem_lead": 7
  },
  "leads": [
+  {
+   "nome": "Jesus (Indicação de Alan Barbosa)",
+   "tel": "5516*****389",
+   "criado": "15:08",
+   "atendente": "Tiago Bernardo",
+   "espera_min": 0.2,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
   {
    "nome": "Eduarda",
    "tel": "5511*****248",
