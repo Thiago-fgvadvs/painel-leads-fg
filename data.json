@@ -1,60 +1,48 @@
 {
- "gerado_em": "21/12/2026, 21:48",
- "data_ref": "21/12/2026",
+ "gerado_em": "22/12/2026, 07:03",
+ "data_ref": "22/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 6,
-  "no_sla": 4,
+  "total": 1,
+  "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
-  "pct_sla": 100,
-  "mediana_geral": 0.8,
-  "leads_7d": 20,
+  "pct_sla": 0,
+  "mediana_geral": null,
+  "leads_7d": 14,
   "tickets_abertos": 236,
   "periodo_dias": 7
  },
- "atendentes": [
-  {
-   "nome": "FG Advogados - Isadora ",
-   "leads": 3,
-   "mediana_min": 0.8
-  },
-  {
-   "nome": "Tiago Bernardo",
-   "leads": 1,
-   "mediana_min": 0.2
-  }
- ],
+ "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 6
+  "Direto/Indicacao": 1
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 5,
-  "Trabalhista": 1
+  "Nao identificada": 1
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 141,
-  "turnos": 507,
-  "respondidos": 504,
+  "grupos_ativos": 118,
+  "turnos": 379,
+  "respondidos": 376,
   "sem_resposta": 3,
   "sem_resposta_grupos": 3,
-  "mediana_min": 2.5,
+  "mediana_min": 2.4,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 356,
-    "mediana_min": 2.3
+    "respostas": 261,
+    "mediana_min": 2.2
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 93,
-    "mediana_min": 11.2
+    "respostas": 63,
+    "mediana_min": 16.5
    },
    {
     "nome": "Tiago Bernardo",
@@ -63,8 +51,8 @@
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 10,
-    "mediana_min": 65.2
+    "respostas": 7,
+    "mediana_min": 64.5
    },
    {
     "nome": "—",
@@ -133,69 +121,14 @@
   "espera_media_s": 12716
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-21T22:08:24.461Z",
-  "min_sem_lead": 160
+  "ultimo_lead_at": "2026-12-22T09:55:27.579Z",
+  "min_sem_lead": 8
  },
  "leads": [
   {
-   "nome": "Jesus",
-   "tel": "5516*****389",
-   "criado": "15:08",
-   "atendente": "Tiago Bernardo",
-   "espera_min": 0.2,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Gabriel Alves",
-   "tel": "5511*****301",
-   "criado": "16:58",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.7,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Meg",
-   "tel": "5511*****164",
-   "criado": "16:07",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.9,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Trabalhista"
-  },
-  {
-   "nome": "Eduarda",
-   "tel": "5511*****248",
-   "criado": "13:56",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.8,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Olha Eu Aqui Dinovo...",
-   "tel": "5579*****108",
-   "criado": "12:41",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  },
-  {
-   "nome": "Marilei",
-   "tel": "5549*****997",
-   "criado": "19:08",
+   "nome": "MARIA BUENO",
+   "tel": "5535*****797",
+   "criado": "06:55",
    "atendente": "—",
    "espera_min": null,
    "status": "RESOLVIDO",
