@@ -1,42 +1,42 @@
 {
- "gerado_em": "22/12/2026, 09:19",
+ "gerado_em": "22/12/2026, 09:34",
  "data_ref": "22/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 1,
+  "total": 2,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 14,
-  "tickets_abertos": 234,
+  "leads_7d": 15,
+  "tickets_abertos": 235,
   "periodo_dias": 7
  },
  "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 1
+  "Direto/Indicacao": 2
  },
  "criativos": [],
  "areas": {
-  "Nao identificada": 1
+  "Nao identificada": 2
  },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 120,
-  "turnos": 381,
-  "respondidos": 379,
+  "grupos_ativos": 121,
+  "turnos": 386,
+  "respondidos": 384,
   "sem_resposta": 2,
   "sem_resposta_grupos": 2,
-  "mediana_min": 2.4,
+  "mediana_min": 2.5,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 263,
+    "respostas": 264,
     "mediana_min": 2.2
    },
    {
@@ -46,8 +46,8 @@
    },
    {
     "nome": "Tiago Bernardo",
-    "respostas": 45,
-    "mediana_min": 2.3
+    "respostas": 49,
+    "mediana_min": 3.1
    },
    {
     "nome": "FG Advogados - Isadora ",
@@ -100,8 +100,8 @@
   "lista": []
  },
  "agora": {
-  "fila": 196,
-  "abertos": 234,
+  "fila": 197,
+  "abertos": 235,
   "com_atendimento": 3,
   "online": 3,
   "offline": 1,
@@ -109,14 +109,25 @@
   "espera_media_s": 3705
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-22T09:55:27.579Z",
-  "min_sem_lead": 144
+  "ultimo_lead_at": "2026-12-22T12:34:13.029Z",
+  "min_sem_lead": 0
  },
  "leads": [
   {
    "nome": "MARIA BUENO",
    "tel": "5535*****797",
    "criado": "06:55",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
+  {
+   "nome": "Francisco STJ",
+   "tel": "5515*****834",
+   "criado": "09:34",
    "atendente": "—",
    "espera_min": null,
    "status": "RESOLVIDO",
