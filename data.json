@@ -1,5 +1,5 @@
 {
- "gerado_em": "22/12/2026, 09:34",
+ "gerado_em": "22/12/2026, 09:49",
  "data_ref": "22/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -11,7 +11,7 @@
   "pct_sla": 0,
   "mediana_geral": null,
   "leads_7d": 15,
-  "tickets_abertos": 235,
+  "tickets_abertos": 234,
   "periodo_dias": 7
  },
  "atendentes": [],
@@ -28,15 +28,15 @@
  "juridico": {
   "dias": 7,
   "grupos_ativos": 121,
-  "turnos": 386,
-  "respondidos": 384,
-  "sem_resposta": 2,
-  "sem_resposta_grupos": 2,
+  "turnos": 389,
+  "respondidos": 388,
+  "sem_resposta": 1,
+  "sem_resposta_grupos": 1,
   "mediana_min": 2.5,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 264,
+    "respostas": 266,
     "mediana_min": 2.2
    },
    {
@@ -46,8 +46,8 @@
    },
    {
     "nome": "Tiago Bernardo",
-    "respostas": 49,
-    "mediana_min": 3.1
+    "respostas": 50,
+    "mediana_min": 3
    },
    {
     "nome": "FG Advogados - Isadora ",
@@ -56,8 +56,8 @@
    },
    {
     "nome": "—",
-    "respostas": 1,
-    "mediana_min": 11.8
+    "respostas": 2,
+    "mediana_min": 2595.8
    }
   ],
   "sem_resposta_lista": [
@@ -66,12 +66,6 @@
     "dia": "21/12",
     "desde": "14:41",
     "ts": 1797874884396
-   },
-   {
-    "grupo": "R.G.D.S x NOVAMED",
-    "dia": "18/12",
-    "desde": "19:16",
-    "ts": 1797632188459
    }
   ]
  },
@@ -79,12 +73,6 @@
   "dias": 7,
   "leads": [],
   "grupos": [
-   {
-    "grupo": "R.G.D.S x NOVAMED",
-    "dia": "18/12",
-    "desde": "19:16",
-    "ts": 1797632188459
-   },
    {
     "grupo": "A.J.P.B",
     "dia": "21/12",
@@ -100,8 +88,8 @@
   "lista": []
  },
  "agora": {
-  "fila": 197,
-  "abertos": 235,
+  "fila": 196,
+  "abertos": 234,
   "com_atendimento": 3,
   "online": 3,
   "offline": 1,
@@ -110,7 +98,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-22T12:34:13.029Z",
-  "min_sem_lead": 0
+  "min_sem_lead": 15
  },
  "leads": [
   {
