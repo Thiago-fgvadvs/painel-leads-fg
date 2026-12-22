@@ -1,5 +1,5 @@
 {
- "gerado_em": "22/12/2026, 12:05",
+ "gerado_em": "22/12/2026, 12:20",
  "data_ref": "22/12/2026",
  "sla_min": 15,
  "kpi": {
@@ -11,7 +11,7 @@
   "pct_sla": 0,
   "mediana_geral": null,
   "leads_7d": 15,
-  "tickets_abertos": 232,
+  "tickets_abertos": 233,
   "periodo_dias": 7
  },
  "atendentes": [],
@@ -28,15 +28,15 @@
  "juridico": {
   "dias": 7,
   "grupos_ativos": 122,
-  "turnos": 400,
-  "respondidos": 399,
-  "sem_resposta": 1,
-  "sem_resposta_grupos": 1,
+  "turnos": 402,
+  "respondidos": 400,
+  "sem_resposta": 2,
+  "sem_resposta_grupos": 2,
   "mediana_min": 2.4,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 277,
+    "respostas": 278,
     "mediana_min": 2.2
    },
    {
@@ -66,6 +66,12 @@
     "dia": "21/12",
     "desde": "14:41",
     "ts": 1797874884396
+   },
+   {
+    "grupo": "M.L.A.D.S x SENDAS DISTRIBUIDORA S/A",
+    "dia": "22/12",
+    "desde": "10:48",
+    "ts": 1797947306816
    }
   ]
  },
@@ -78,6 +84,12 @@
     "dia": "21/12",
     "desde": "14:41",
     "ts": 1797874884396
+   },
+   {
+    "grupo": "M.L.A.D.S x SENDAS DISTRIBUIDORA S/A",
+    "dia": "22/12",
+    "desde": "10:48",
+    "ts": 1797947306816
    }
   ]
  },
@@ -88,8 +100,8 @@
   "lista": []
  },
  "agora": {
-  "fila": 195,
-  "abertos": 232,
+  "fila": 196,
+  "abertos": 233,
   "com_atendimento": 3,
   "online": 3,
   "offline": 1,
@@ -98,7 +110,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-22T12:34:13.029Z",
-  "min_sem_lead": 151
+  "min_sem_lead": 167
  },
  "leads": [
   {
