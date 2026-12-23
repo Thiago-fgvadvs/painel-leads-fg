@@ -1,41 +1,49 @@
 {
- "gerado_em": "23/12/2026, 09:41",
+ "gerado_em": "23/12/2026, 09:56",
  "data_ref": "23/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 0,
-  "no_sla": 0,
+  "total": 2,
+  "no_sla": 1,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
-  "pct_sla": 0,
-  "mediana_geral": null,
-  "leads_7d": 12,
-  "tickets_abertos": 232,
+  "pct_sla": 100,
+  "mediana_geral": 0.6,
+  "leads_7d": 14,
+  "tickets_abertos": 233,
   "periodo_dias": 7
  },
- "atendentes": [],
+ "atendentes": [
+  {
+   "nome": "FG Advogados - Isadora ",
+   "leads": 1,
+   "mediana_min": 0.6
+  }
+ ],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 0
+  "Direto/Indicacao": 2
  },
  "criativos": [],
- "areas": {},
+ "areas": {
+  "Nao identificada": 2
+ },
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
   "grupos_ativos": 104,
-  "turnos": 323,
-  "respondidos": 322,
+  "turnos": 325,
+  "respondidos": 324,
   "sem_resposta": 1,
   "sem_resposta_grupos": 1,
   "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 225,
-    "mediana_min": 2.2
+    "respostas": 227,
+    "mediana_min": 2.1
    },
    {
     "nome": "Tiago Bernardo",
@@ -86,17 +94,40 @@
   "lista": []
  },
  "agora": {
-  "fila": 196,
-  "abertos": 232,
+  "fila": 197,
+  "abertos": 233,
   "com_atendimento": 3,
   "online": 2,
   "offline": 1,
   "ausentes": 1,
-  "espera_media_s": 3724
+  "espera_media_s": 3705
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-22T12:34:13.029Z",
-  "min_sem_lead": 1447
+  "ultimo_lead_at": "2026-12-23T12:52:39.286Z",
+  "min_sem_lead": 3
  },
- "leads": []
+ "leads": [
+  {
+   "nome": "Henrique Gameleira",
+   "tel": "5511*****948",
+   "criado": "09:52",
+   "atendente": "FG Advogados - Isadora ",
+   "espera_min": 0.6,
+   "status": "NO_SLA",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  },
+  {
+   "nome": "valda",
+   "tel": "5561*****101",
+   "criado": "09:50",
+   "atendente": "—",
+   "espera_min": null,
+   "status": "RESOLVIDO",
+   "origem": "Direto/Indicacao",
+   "criativo": null,
+   "area": "Nao identificada"
+  }
+ ]
 }
