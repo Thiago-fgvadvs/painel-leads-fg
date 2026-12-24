@@ -1,49 +1,40 @@
 {
- "gerado_em": "23/12/2026, 21:45",
- "data_ref": "23/12/2026",
+ "gerado_em": "24/12/2026, 07:01",
+ "data_ref": "24/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 2,
-  "no_sla": 1,
+  "total": 0,
+  "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
   "fora_horario": 0,
-  "pct_sla": 100,
-  "mediana_geral": 0.6,
-  "leads_7d": 14,
+  "pct_sla": 0,
+  "mediana_geral": null,
+  "leads_7d": 12,
   "tickets_abertos": 233,
   "periodo_dias": 7
  },
- "atendentes": [
-  {
-   "nome": "FG Advogados - Isadora ",
-   "leads": 1,
-   "mediana_min": 0.6
-  }
- ],
+ "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 2
+  "Direto/Indicacao": 0
  },
  "criativos": [],
- "areas": {
-  "Trabalhista": 1,
-  "Nao identificada": 1
- },
+ "areas": {},
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 104,
-  "turnos": 356,
-  "respondidos": 355,
+  "grupos_ativos": 93,
+  "turnos": 279,
+  "respondidos": 278,
   "sem_resposta": 1,
   "sem_resposta_grupos": 1,
   "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 245,
+    "respostas": 190,
     "mediana_min": 2.2
    },
    {
@@ -53,13 +44,13 @@
    },
    {
     "nome": "Advogados - FG",
-    "respostas": 39,
-    "mediana_min": 14.6
+    "respostas": 19,
+    "mediana_min": 45.5
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 6,
-    "mediana_min": 66.1
+    "respostas": 4,
+    "mediana_min": 49.6
    },
    {
     "nome": "—",
@@ -105,30 +96,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-23T12:52:39.286Z",
-  "min_sem_lead": 713
+  "min_sem_lead": 1268
  },
- "leads": [
-  {
-   "nome": "Henrique Gameleira",
-   "tel": "5511*****948",
-   "criado": "09:52",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.6,
-   "status": "NO_SLA",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Trabalhista"
-  },
-  {
-   "nome": "valda",
-   "tel": "5561*****101",
-   "criado": "09:50",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  }
- ]
+ "leads": []
 }
