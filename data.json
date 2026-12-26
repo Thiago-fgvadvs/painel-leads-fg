@@ -1,55 +1,41 @@
 {
- "gerado_em": "25/12/2026, 21:57",
- "data_ref": "25/12/2026",
+ "gerado_em": "26/12/2026, 07:12",
+ "data_ref": "26/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 2,
+  "total": 0,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
-  "fora_horario": 1,
+  "fora_horario": 0,
   "pct_sla": 0,
   "mediana_geral": null,
-  "leads_7d": 14,
+  "leads_7d": 13,
   "tickets_abertos": 236,
   "periodo_dias": 7
  },
- "atendentes": [
-  {
-   "nome": "FG Advogados - Isadora ",
-   "leads": 1,
-   "mediana_min": null
-  }
- ],
+ "atendentes": [],
  "origem": {
-  "Anuncio": 1,
-  "Direto/Indicacao": 1
+  "Anuncio": 0,
+  "Direto/Indicacao": 0
  },
- "criativos": [
-  {
-   "url": "fb.me/7I61m723H",
-   "leads": 1
-  }
- ],
- "areas": {
-  "Trabalhista": 1,
-  "Nao identificada": 1
- },
+ "criativos": [],
+ "areas": {},
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 79,
-  "turnos": 218,
-  "respondidos": 217,
+  "grupos_ativos": 76,
+  "turnos": 209,
+  "respondidos": 208,
   "sem_resposta": 1,
   "sem_resposta_grupos": 1,
   "mediana_min": 2.3,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 148,
-    "mediana_min": 2.2
+    "respostas": 140,
+    "mediana_min": 2.3
    },
    {
     "nome": "Tiago Bernardo",
@@ -63,8 +49,8 @@
    },
    {
     "nome": "FG Advogados - Isadora ",
-    "respostas": 2,
-    "mediana_min": 68
+    "respostas": 1,
+    "mediana_min": 68.4
    },
    {
     "nome": "—",
@@ -110,30 +96,7 @@
  },
  "captacao": {
   "ultimo_lead_at": "2026-12-26T00:01:14.203Z",
-  "min_sem_lead": 56
+  "min_sem_lead": 611
  },
- "leads": [
-  {
-   "nome": "José Cardoso",
-   "tel": "5521*****695",
-   "criado": "21:01",
-   "atendente": "FG Advogados - Isadora ",
-   "espera_min": 0.6,
-   "status": "FORA_HORARIO",
-   "origem": "Anuncio",
-   "criativo": "fb.me/7I61m723H",
-   "area": "Trabalhista"
-  },
-  {
-   "nome": "558594477141",
-   "tel": "5585*****141",
-   "criado": "07:47",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  }
- ]
+ "leads": []
 }
