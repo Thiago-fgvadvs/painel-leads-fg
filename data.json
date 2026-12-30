@@ -1,9 +1,9 @@
 {
- "gerado_em": "28/12/2026, 18:27",
- "data_ref": "28/12/2026",
+ "gerado_em": "30/12/2026, 16:01",
+ "data_ref": "30/12/2026",
  "sla_min": 15,
  "kpi": {
-  "total": 1,
+  "total": 0,
   "no_sla": 0,
   "fora_sla": 0,
   "sem_resposta": 0,
@@ -11,70 +11,39 @@
   "pct_sla": 0,
   "mediana_geral": null,
   "leads_7d": 10,
-  "tickets_abertos": 238,
+  "tickets_abertos": 239,
   "periodo_dias": 7
  },
  "atendentes": [],
  "origem": {
   "Anuncio": 0,
-  "Direto/Indicacao": 1
+  "Direto/Indicacao": 0
  },
  "criativos": [],
- "areas": {
-  "Nao identificada": 1
- },
+ "areas": {},
  "sem_resposta_lista": [],
  "fora_sla_lista": [],
  "juridico": {
   "dias": 7,
-  "grupos_ativos": 68,
-  "turnos": 135,
-  "respondidos": 134,
-  "sem_resposta": 1,
-  "sem_resposta_grupos": 1,
-  "mediana_min": 2.2,
+  "grupos_ativos": 52,
+  "turnos": 94,
+  "respondidos": 94,
+  "sem_resposta": 0,
+  "sem_resposta_grupos": 0,
+  "mediana_min": 2,
   "atendentes": [
    {
     "nome": "Julia",
-    "respostas": 118,
-    "mediana_min": 2.2
-   },
-   {
-    "nome": "Tiago Bernardo",
-    "respostas": 14,
-    "mediana_min": 3.9
-   },
-   {
-    "nome": "Advogados - FG",
-    "respostas": 1,
-    "mediana_min": 7.8
-   },
-   {
-    "nome": "FG Advogados - Isadora ",
-    "respostas": 1,
-    "mediana_min": 68.4
+    "respostas": 94,
+    "mediana_min": 2
    }
   ],
-  "sem_resposta_lista": [
-   {
-    "grupo": "A.J.P.B",
-    "dia": "22/12",
-    "desde": "11:44",
-    "ts": 1797950698849
-   }
-  ]
+  "sem_resposta_lista": []
  },
  "pendencias": {
   "dias": 7,
   "leads": [],
-  "grupos": [
-   {
-    "grupo": "A.J.P.B",
-    "dia": "22/12",
-    "desde": "11:44",
-    "ts": 1797950698849
-   }
-  ]
+  "grupos": []
  },
  "contratos": {
   "dias": 7,
@@ -83,29 +52,17 @@
   "lista": []
  },
  "agora": {
-  "fila": 200,
-  "abertos": 238,
+  "fila": 201,
+  "abertos": 239,
   "com_atendimento": 3,
   "online": 2,
   "offline": 2,
   "ausentes": 0,
-  "espera_media_s": 3605
+  "espera_media_s": 3587
  },
  "captacao": {
-  "ultimo_lead_at": "2026-12-28T13:04:24.069Z",
-  "min_sem_lead": 503
+  "ultimo_lead_at": "2026-12-29T23:27:24.528Z",
+  "min_sem_lead": 1174
  },
- "leads": [
-  {
-   "nome": "José Neves /Eletricista",
-   "tel": "5527*****343",
-   "criado": "10:04",
-   "atendente": "—",
-   "espera_min": null,
-   "status": "RESOLVIDO",
-   "origem": "Direto/Indicacao",
-   "criativo": null,
-   "area": "Nao identificada"
-  }
- ]
+ "leads": []
 }
